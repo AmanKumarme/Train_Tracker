@@ -437,6 +437,142 @@ body:not(.max) .hero{z-index:3}
 #ring .recheck{display:flex;margin:0 auto 9px;min-height:36px}
 @media(max-width:420px){.calendarFields,.calendarFields+.calendarFields{grid-template-columns:minmax(0,1fr);gap:13px;margin-bottom:13px}.calendarForm .btn{padding-inline:10px}.calEntry{gap:10px}}
 
+/* Saved trip and background alert setup */
+.autoEntry{width:100%;display:flex;text-align:left;justify-content:flex-start;gap:12px;background:#eff6ff;border:1px solid #d8e7ff;border-radius:12px;padding:12px;color:#133b76;margin:0 0 14px}
+.autoEntry:hover{background:#e4f0ff;border-color:#a9ceff}
+.autoEntry>.ico{margin-left:auto;width:17px;color:var(--blue)}
+.autoEntry .signal{border-radius:10px}
+.autoEntry b,.autoEntry small{display:block}
+.autoEntry b{font-size:.96rem}
+.autoEntry small{color:#466587;font-size:.83rem;line-height:1.4;margin-top:1px}
+.autoEntry+.trainList{gap:9px}
+.autoPanel{overflow-wrap:anywhere}
+#content .autoLead{margin:0 0 16px;line-height:1.5;font-size:.96rem;color:#485e7d}
+.autoLabel{display:block;font-weight:bold;font-size:.89rem;margin-bottom:6px}
+#autoTrip{font-size:1rem;font-weight:700;text-overflow:ellipsis;padding-inline:11px 32px;background-color:#fff}
+#autoName{color:var(--muted);font-size:.88rem;padding:5px 2px 15px}
+.channel{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:4px;border:1px solid #e5edf5;border-radius:12px;background:#eff4fa}
+.channel button{font-weight:bold;line-height:1.3;font-size:.94rem;min-height:42px;gap:7px;border:1px solid transparent;border-radius:9px;color:var(--muted)}
+.channel button[aria-pressed=true]{background:#fff;color:var(--darkblue);box-shadow:0 2px 4px #1d487513;border-color:#dce7f6}
+.channel button[data-act="chatInfo"][aria-pressed=true]{color:#047451}
+.channel .ico{width:18px}
+.methodInfo{padding-top:15px}
+.methodInfo ol{margin:12px 0 16px;padding:0;list-style:none;counter-reset:steps}
+.methodInfo li{position:relative;padding-left:32px;color:#354c6d;line-height:1.48;font-size:.93rem;counter-increment:steps}
+.methodInfo li+li{margin-top:10px}
+.methodInfo li:before{content:counter(steps);position:absolute;top:0;left:0;border-radius:50%;color:var(--darkblue);background:var(--tint);width:23px;height:23px;text-align:center;line-height:23px;font-size:.81rem;font-weight:bold}
+.externalGo,.providerStop{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none}
+.externalGo{min-height:47px}
+.externalGo:hover{text-decoration:none}
+.btn.chatGo{color:#fff;background:#057652;border-color:#057652}
+.btn.chatGo:hover{background:#056444}
+#content .autoPanel .fine{font-size:.84rem;margin:8px 0 0;line-height:1.45}
+.externalStop{margin:14px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:.9rem}
+.externalStop summary{cursor:pointer;color:#304f73;font-weight:bold;padding:13px 0}
+.externalStop[open] summary{padding-bottom:7px}
+#content .externalStop p{font-size:.86rem;margin-bottom:10px}
+.providerStop{font-size:.88rem;font-weight:700;color:#ac262c;margin-bottom:12px;justify-content:flex-start;min-height:33px}
+.providerStop .ico{width:16px}
+#content .localPrefs .toggleLabel{margin:14px 0 0;font-size:.94rem}
+#content .localPrefs .fine{margin:1px 0 14px}
+#content .localPrefs .pauseNote{color:#a22926;font-size:.85rem}
+.autoFoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 0}
+.autoFoot .btn{min-width:100px}
+.autoEmpty{display:flex;flex-direction:column;align-items:center;text-align:center;background:#f2f7ff;padding:20px 15px;border-radius:13px}
+.autoEmpty>.ico{width:30px;height:30px;color:var(--blue);margin-bottom:8px}
+#content .autoEmpty p{margin:5px 0 14px;font-size:.9rem}
+.savedCountdown{font-weight:bold;color:#1153bd;font-size:.8rem}
+.siteOnly{font-size:.85rem;text-align:center;display:flex;justify-content:center;gap:6px;color:var(--muted);margin:0 15px 16px;flex-wrap:wrap}
+.siteOnly .link{font-size:inherit}
+@media(max-width:410px){.autoEntry{gap:9px;padding:11px 10px}.channel button{font-size:.88rem;gap:6px}.channel .ico{width:16px}#autoTrip{font-size:.93rem}}
+@media(max-width:349px){.channel .ico{display:none}.autoEntry>.ico{display:none}.autoEntry small{font-size:.78rem}.autoEntry .signal{width:30px;height:30px}.methodInfo li{font-size:.9rem}}
+
+
+/* Reservation entry and ticket */
+.heroText{padding-bottom:17px}
+.ticketCTA{display:flex;align-items:center;gap:12px;margin-top:13px;font-size:.94rem;color:#2b4866}
+.ticketLaunch{display:inline-flex;align-items:center;gap:7px;min-height:38px;border:1px solid #bed8fb;border-radius:10px;font-size:.91rem;padding:7px 13px;color:#104fbe;font-weight:700;background:#f8fcff}
+.ticketLaunch:hover{background:#fff;border-color:#82b7ff}
+.ticketLaunch .ico:last-child{width:15px}
+.ticketLaunch .ico:first-child{width:18px}
+#ticketPanel{outline:none;overflow-wrap:anywhere}
+.pnrIntro{display:flex;align-items:center;gap:12px;margin-bottom:19px}
+.pnrIntro>span{height:46px;width:46px;flex:none;border-radius:14px;background:var(--tint);color:#1259de;display:grid;place-items:center}
+.pnrIntro .ico{width:25px;height:25px}
+.pnrIntro b,.pnrIntro small{display:block}
+.pnrIntro small,.ticketSection small{color:var(--muted);font-size:.86rem;margin-top:3px}
+.ticketLabel{display:block;font-size:.9rem;font-weight:bold;margin-bottom:6px}
+#ticketPanel .control{display:block;font-size:1rem;background:white}
+#ticketPanel .pnrNum{padding:13px 14px;font-size:1.25rem;font-weight:bold;letter-spacing:.16em;font-variant-numeric:tabular-nums}
+#ticketPanel .pnrNum::placeholder{font-size:1rem;letter-spacing:normal;color:#6b7c91;font-weight:400}
+#ticketPanel .control:focus{border-color:#448bfb;box-shadow:0 0 0 3px #2272f314;outline:none}
+#content .smallTicket{font-size:.84rem;line-height:1.45;margin:8px 0 13px;color:#4c647f}
+.pnrConsent{display:flex;gap:10px;align-items:flex-start;font-size:.89rem;padding:13px 12px;margin:16px 0;background:#f2f6fb;border:1px solid #e3ebf5;border-radius:12px;color:#334b69;cursor:pointer;line-height:1.48}
+.pnrConsent input{accent-color:var(--blue);width:18px;height:18px;flex:none;margin:1px 0}
+#ticketPanel .btn{display:flex;width:100%;padding:11px 10px;min-height:45px}
+.sampleTicket{display:flex;margin:10px auto 0;min-height:40px;font-size:.91rem}
+.ticketFoot,.ticketBtns{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ticketFoot{border-top:1px solid #dfebf3;padding-top:14px;margin-top:15px}
+.ticketFoot a,.ticketLink{display:inline-flex;align-items:center;gap:5px;font-weight:bold;font-size:.85rem}
+.ticketFoot a .ico,#ticketUpdateResult .ico{width:14px;height:14px}
+.ticketFoot a:last-child{font-weight:400;color:#4f6482}
+.ticketBtns{margin-top:17px}
+#ticketPanel .ticketBtns .btn{width:auto;min-width:115px;padding:9px 16px}
+#pnrError:not(:empty),#ticketUpdateResult:not(:empty),#content .ticketWarning{background:#fff7e9;padding:10px 12px;border:1px solid #f4dfc0;border-radius:10px;color:#784311;font-size:.86rem;margin:10px 0}
+#ticketUpdateResult:not(:empty){background:var(--tint);border-color:#d7e6fc;color:#234466}
+.ticketStub{background:#f4f8ff;border:1px solid #d4e3fa;overflow:hidden;border-radius:15px}
+.stubHead,.stubTrain,.passengerRows li>div,.ticketSection{display:flex;gap:8px;align-items:center}
+.stubHead{padding:11px 15px 0;font-weight:bold;color:#1052bb;font-size:.85rem;letter-spacing:.01em}
+.stubTrain{padding:11px 15px 14px;line-height:1.25;font-size:1.05rem}
+.stubTrain .no{background:#195eda;color:#fff;font-size:.86rem}
+.ticketFacts{border-top:1px dashed #b5ceef;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:0;padding:13px 15px 15px;gap:14px 10px}
+.ticketFacts dt{font-size:.79rem;color:#4a6384;margin-bottom:2px}
+.ticketFacts dd{margin:0;font-weight:bold;font-size:.91rem;line-height:1.36}
+.ticketSection,.passengerRows li>div{justify-content:space-between}
+#ticketPanel .ticketSection{margin:17px 0 3px}
+#content .ticketSection h3{margin:0}
+.passengerRows{display:grid;gap:0;list-style:none;margin:0;padding:0}
+.passengerRows li{padding:11px 0;font-size:.92rem;border-bottom:1px solid #e1e8f1}
+.passengerRows li>div>b{flex:none}
+.passengerRows strong,.passengerRows small{display:block;margin-top:4px}
+.passengerRows strong{font-size:.9rem;color:#2a4667}
+.passengerRows small{font-size:.84rem;color:var(--muted)}
+.pnrBadge{font-size:.83rem;line-height:1.35;text-align:right;font-weight:700;background:#fff3d9;color:#804800;padding:5px 9px;border-radius:9px}
+.pnrBadge.confirmed{background:#e2f7ed;color:#067349}
+.pnrBadge.cancelled{background:#fff0f0;color:#b23142}
+.ticketLink{width:100%;min-height:40px;font-size:.91rem;color:var(--darkblue)}
+#pnrUpdates{border-block:1px solid #dbe6f6;margin:12px 0 14px}
+#pnrUpdates summary{cursor:pointer;font-size:.95rem;font-weight:bold;padding:13px 0}
+#pnrUpdates summary .ico{width:18px;height:18px;margin:0 8px 1px 3px;color:var(--blue)}
+#ticketPanel #pnrUpdates p{font-size:.86rem}
+#pnrUpdates .btn{margin-top:8px}
+#content .pnrReview{font-size:.89rem;background:#eef5ff;border-radius:11px;border:1px solid #d3e6ff;padding:11px 12px;color:#294768;line-height:1.45}
+@media(max-width:590px){.heroText{padding-bottom:12px}.ticketCTA{gap:9px;font-size:.86rem;margin-top:9px}.ticketLaunch{font-size:.86rem;padding:6px 10px;min-height:37px}.ticketFacts{gap:12px 9px;padding:12px}.ticketFacts dd{font-size:.87rem}.stubHead,.stubTrain{padding-inline:12px}}
+@media(max-width:360px){.ticketCTA{font-size:.8rem}.ticketLaunch .ico:last-child{display:none}.ticketFoot{gap:14px}.ticketFacts dd{font-size:.84rem}.pnrConsent{padding:11px;font-size:.85rem}}
+
+
+[hidden]{display:none!important}
+#seatRunning,.seatOpt,.alarmConfig{background:#f3f8ff;border:1px solid #ccdefa;border-radius:15px;padding:15px 16px;margin:14px 0}
+#seatRunning,.seatOpt strong,.testBells,.alarmMeter{display:flex;align-items:center;gap:10px}
+#seatRunning{margin:16px 0 0;line-height:1.4;color:#124996}
+#seatRunning>div{flex:1}
+#seatRead{display:block;font-size:.83rem;color:#355271}
+#seatRunning .signal{background:#e1edff}
+#ticketPanel .seatOpt p,.phoneSteps{font-size:.9rem;line-height:1.5;color:#395271;margin:8px 0 13px}
+.seatOpt .link{margin:10px auto 0;display:flex;align-items:center;justify-content:center;font-size:.87rem}
+.testBells{margin-top:12px}
+.testBells .btn{flex:1;padding:11px 6px;font-size:.9rem}
+#bellDuration{background:#fff}
+#content .alarmConfig p{margin:9px 0 0;font-size:.84rem}
+.alarmMeter{border-radius:11px;background:#edf5ff;color:#2059af;justify-content:space-between;padding:12px 16px;margin-top:14px;font-size:.9rem}
+.alarmMeter b{font-variant-numeric:tabular-nums}
+.upgradeText{white-space:pre-line}
+.phoneSteps{padding-left:21px}
+.phoneSteps li{margin-bottom:7px}
+#getApk{margin-top:10px}
+@media(max-width:400px){#seatRunning{padding:10px;gap:7px}#seatRunning .signal{display:none}.testBells .btn{font-size:.84rem}.testBells{gap:6px}}
+.reviewSeat{display:flex;gap:8px;align-items:center;font-size:.88rem;line-height:1.3;margin:9px 0 13px;color:#123d78}.reviewSeat input{width:17px;height:17px;accent-color:var(--blue);flex:none}
+
 </style>
   
   
@@ -464,9 +600,13 @@ body:not(.max) .hero{z-index:3}
       <div class="field" data-ico="pin"><input aria-label="Boarding station" name="board" id="board" placeholder="Boarding station" maxlength="75" spellcheck="false" required></div>
       <button class="btn primary find" type="submit">Track train</button>
     </form>
+    <div class="ticketCTA"><span>Have a reserved ticket?</span>
+     <button type="button" class="ticketLaunch" data-act="pnr" data-ico="ticket">Check PNR<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
+    </div>
   </div>
  </section>
  <div class="wrap">
+  <div id="seatRunning" hidden><span class="signal" data-ico="ticket"></span><div><b>PNR watch on</b><small id="seatRead"></small></div><button type="button" class="btn danger" data-act="endSeat">Stop</button></div>
   <div class="message" id="saveStatus" hidden>Browser storage is disabled. Changes will last for this tab only.</div>
   <div class="layout">
     <section class="card active" id="active" aria-label="Tracked train">
@@ -1207,23 +1347,67 @@ const RailAlerts=(()=>{
 if(typeof module!=='undefined')module.exports=RailAlerts;
 
 </script>
-<script>
-/* A browser can suspend sound. Only a real user gesture arms the Web Audio context. */
+<script>/* Keep a minimal passenger baseline in memory. Never treat the original
+   booking column as a previous observation. A first reading is silent. */
+const SeatChanges=(()=>{
+  const seconds=s=>[60,90,120].includes(+s)?+s:90;
+  function status(raw){
+    const v=String(raw||'').trim().toUpperCase().replace(/^W\/L/,'WL');
+    if(/^(?:CNF|CONFIRMED|CONFIRM|CNFM)(?:$|[^A-Z])/.test(v))return 'CNF';
+    if(/^R\.?A\.?C(?:$|[^A-Z])/.test(v))return 'RAC';
+    if(/^(?:[A-Z]*WL(?:$|[^A-Z])|WAIT(?:ING)?(?:\s*LIST)?)/.test(v))return 'WL';
+    if(/^(?:CAN|WEBCAN|REGRET|RELEASE|MOD|DROPPED)/.test(v))return 'CANCEL';
+    return '';
+  }
+  const valid=(a,b)=>a==='WL'&&(b==='RAC'||b==='CNF')||a==='RAC'&&b==='CNF';
+  function snapshot(t){
+    const people=t.people.map((p,i)=>({key:p.key?'S'+p.key:'I'+(i+1),index:i+1,state:status(p.current)}));
+    if(!people.length||new Set(people.map(p=>p.key)).size!==people.length)throw Error('PASSENGERS');
+    return people;
+  }
+  function compare(old,now){
+    if(old.length!==now.length)throw Error('PASSENGERS');
+    const changes=[];
+    const people=old.map(p=>{
+      const n=now.find(item=>item.key===p.key);
+      if(!n)throw Error('PASSENGERS');
+      if(valid(p.state,n.state)){
+        changes.push({index:p.index,from:p.state,to:n.state});
+        return {...p,state:n.state};
+      }
+      if(!p.state||n.state==='CANCEL')return {...p,state:n.state};
+      return p;
+    });
+    return {people,changes};
+  }
+  function words(changes,lang){
+    const hi=lang==='hi-IN',part={WL:hi?'प्रतीक्षा सूची':'waiting list',RAC:hi?'आर ए सी':'R A C',CNF:hi?'कन्फर्म':'confirmed'};
+    const body=changes.map(c=>'Passenger '+c.index+' · '+c.from+' → '+c.to).join('\n');
+    const speech=changes.length>2?(hi?'आपके टिकट में कई यात्रियों की बुकिंग बदल गई है। स्थिति जाँचें।':'Several passengers have a reservation update. Please check your ticket.'):
+      changes.map(c=>hi?'यात्री '+c.index+'। आपकी सीट '+part[c.from]+' से '+part[c.to]+' हो गई है।':
+        'Passenger '+c.index+'. Your reservation changed from '+part[c.from]+' to '+part[c.to]+'.').join(' ');
+    return {body,speech};
+  }
+  return {seconds,status,snapshot,compare,valid,words};
+})();
+if(typeof module!=='undefined')module.exports=SeatChanges;
+
+
+/* Timed alert rounds. Deadline is wall-clock based, including across a
+   browser suspension. Do not queue speech while an utterance is running. */
 const RailPlayer=(()=>{
-  'use strict';
-  let audio=null, group=null, timers=[], speaking=false, buzzing=false;
+  let audio=null,group=null,timers=[],speaking=null,buzzing=false,end=0,token=0,done=null;
   const voices=()=>window.speechSynthesis?.getVoices?.()||[];
   const supportsVoice=()=>!!window.speechSynthesis&&!!window.SpeechSynthesisUtterance;
-  function language(lang){
-    const list=voices();
-    return list.find(v=>v.lang.replace('_','-').toLowerCase()===lang.toLowerCase())||
-      list.find(v=>v.lang.slice(0,2).toLowerCase()===lang.slice(0,2));
+  function voice(lang){
+    return voices().find(v=>v.lang.replace('_','-').toLowerCase()===lang.toLowerCase())||
+      voices().find(v=>v.lang.slice(0,2).toLowerCase()===lang.slice(0,2));
   }
   function voiceNote(lang){
-    if(!lang)return '';
-    if(!supportsVoice())return 'This browser has no voice support.';
-    if(voices().length&&!language(lang))return 'Install a '+(lang==='hi-IN'?'Hindi':'English')+' text-to-speech voice on your device, then reload.';
-    return 'Uses your device’s '+(lang==='hi-IN'?'Hindi':'English')+' voice.';
+    if(!lang)return 'Voice is off.';
+    if(!supportsVoice())return 'This browser has no speech support.';
+    if(voices().length&&!voice(lang))return 'Install a '+(lang==='hi-IN'?'Hindi':'English')+' voice on your phone, then reload.';
+    return 'Uses the '+(lang==='hi-IN'?'Hindi':'English')+' voice on your device.';
   }
   function arm(){
     try{
@@ -1234,66 +1418,65 @@ const RailPlayer=(()=>{
     }catch{}
   }
   function silence(){
+    token++;end=0;done=null;
     timers.forEach(clearTimeout);timers=[];
     if(group){try{group.disconnect()}catch{}group=null}
     if(buzzing)try{navigator.vibrate?.(0)}catch{}
     if(speaking)try{window.speechSynthesis?.cancel()}catch{}
-    buzzing=speaking=false;
+    buzzing=false;speaking=null;
   }
-  function chime(test,voice){
-    if(!audio||audio.state==='closed')return false;
-    if(audio.state==='suspended')audio.resume().catch(()=>{});
-    const gain=audio.createGain();
-    group=gain;gain.gain.value=0.32;gain.connect(audio.destination);
-    // Fade at the edges of each note. Leave room for speech between the chimes.
-    for(const offset of test?[0]:voice?[0,9,10.35]:[0,1.35,3,4.35,6,7.35,9,10.35]){
-      [740,988,1245,988].forEach((frequency,i)=>{
-        const start=audio.currentTime+0.04+offset+i*.21;
-        const note=audio.createOscillator(),env=audio.createGain();
-        note.type='sine';note.frequency.value=frequency;
-        env.gain.setValueAtTime(.0001,start);
-        env.gain.exponentialRampToValueAtTime(.94,start+.024);
-        env.gain.exponentialRampToValueAtTime(.0001,start+.32);
-        note.connect(env).connect(gain);
-        note.start(start);note.stop(start+.35);
-      });
-    }
-    timers.push(setTimeout(()=>{if(group===gain){gain.disconnect();group=null}},test?1400:12000));
-    return true;
+  function expire(){
+    if(end&&Date.now()>=end){const f=done;silence();f?.()}
   }
-  function play(p,text,test=false){
+  function play(p,text,test=false,finish){
     silence();
-    const warnings=[];
+    const serial=token,duration=SeatChanges.seconds(p.seconds)*1000;
+    end=Date.now()+duration;done=finish;
+    const warnings=[],say=p.voice&&supportsVoice()&&(!voices().length||voice(p.voice));
+    const later=(fn,delay)=>timers.push(setTimeout(()=>{
+      if(serial!==token)return;
+      if(Date.now()>=end){expire();return}
+      fn();
+    },delay));
+    if(p.voice&&!say)warnings.push(voiceNote(p.voice));
     if(p.sound){
-      try{if(!chime(test,p.voice))warnings.push('Sound unavailable.')}
-      catch{warnings.push('Sound unavailable.')}
-      if(audio?.state==='suspended')warnings.push('Tap Test alert to enable sound.');
-    }
-    if(p.vibrate){
       try{
-        buzzing=!!navigator.vibrate?.(test?[240,120,280]:[500,250,500,250,750,500,500,250,750]);
-        if(!buzzing)warnings.push('Vibration unavailable.');
-      }catch{warnings.push('Vibration unavailable.')}
+        group=audio.createGain();group.gain.value=.29;group.connect(audio.destination);
+        if(audio.state==='suspended'){audio.resume().catch(()=>{});warnings.push('Tap Test alert to enable sound.')}
+      }catch{warnings.push('Sound unavailable.')}
     }
-    if(p.voice){
-      if(!supportsVoice()||voices().length&&!language(p.voice))warnings.push(voiceNote(p.voice));
-      else{
-        const say=()=>{
-          try{
-            const line=new SpeechSynthesisUtterance(text),v=language(p.voice);
-            line.lang=p.voice;line.rate=.94;line.volume=1;if(v)line.voice=v;
-            line.onend=line.onerror=()=>{speaking=false};
-            speaking=true;speechSynthesis.speak(line);
-          }catch{speaking=false}
-        };
-        if(p.sound)timers.push(setTimeout(say,1080));else say();
-      }
-    }
+    if(!p.voice&&!p.sound&&!p.vibrate)warnings.push('Sound, speech and vibration are off.');
+    const speak=()=>{
+      if(!say||speaking||end-Date.now()<3800)return;
+      try{
+        const u=new SpeechSynthesisUtterance(text),v=voice(p.voice);
+        u.lang=p.voice;u.rate=1;u.volume=1;if(v)u.voice=v;
+        u.onend=u.onerror=()=>{if(u===speaking)speaking=null};
+        speaking=u;window.speechSynthesis.speak(u);
+      }catch{speaking=null}
+    };
+    const cycle=()=>{
+      const left=end-Date.now();
+      if(group&&!speaking&&left>=1150)try{
+        [740,988,1245,988].forEach((hz,i)=>{
+          const note=audio.createOscillator(),env=audio.createGain(),start=audio.currentTime+.035+i*.19;
+          note.frequency.value=hz;env.gain.setValueAtTime(.0001,start);
+          env.gain.exponentialRampToValueAtTime(.94,start+.025);
+          env.gain.exponentialRampToValueAtTime(.0001,start+.31);
+          note.connect(env).connect(group);note.start(start);note.stop(start+.34);
+        });
+      }catch{}
+      if(p.vibrate&&left>=1000)try{buzzing=!!navigator.vibrate?.([350,140,350])}catch{}
+      if(say&&left>=5000){if(group)later(speak,1040);else speak()}
+      const gap=say?10000:3000;
+      if(left>gap)later(cycle,gap);
+    };
+    cycle();
+    timers.push(setTimeout(()=>{if(serial===token)expire()},duration));
     return warnings.join(' ');
   }
-  return {arm,silence,play,voiceNote,supportsVoice,armed:()=>audio?.state==='running'};
+  return {arm,silence,expire,play,voiceNote,supportsVoice,remaining:()=>Math.max(0,Math.ceil((end-Date.now())/1000)),armed:()=>audio?.state==='running'};
 })();
-
 </script>
 <script>
 /* Create one private iCalendar event on the device. No network or calendar API. */
@@ -1373,13 +1556,256 @@ const RailLookups=(()=>{
 if(typeof module!=='undefined')module.exports=RailLookups;
 
 </script>
-<script>
+<script>/* Reserved tickets have a separate, temporary data path. Only route fields may
+   pass into the tracker. Never log, cache or include a booking ID in a URL. */
+const RailTicket=(()=>{
+  'use strict';
+  const trim=v=>typeof v==='string'||typeof v==='number'?String(v).trim():'';
+  const key=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+  const clean=v=>trim(v).replace(/[\u0000-\u001f\u007f]/g,' ').replace(/\s+/g,' ').slice(0,96);
+  const pnr=v=>{const n=trim(v).replace(/[\s-]/g,'');return /^\d{10}$/.test(n)?n:''};
+  const safe=v=>{const s=clean(v);return /[<>@]|(?:\d[\s-]*){9}/.test(s)?'':s};
+  function get(obj,...names){
+    if(!obj||typeof obj!=='object')return;
+    for(const n of names){
+      const k=Object.keys(obj).find(k=>key(k)===key(n));
+      if(k&&obj[k]!==null&&obj[k]!==''&&obj[k]!==undefined)return obj[k];
+    }
+  }
+  function layers(input){
+    const result=[],used=new Set();
+    function visit(o,level){
+      if(!o||typeof o!=='object'||level>5||used.has(o)||result.length>=30)return;
+      used.add(o);
+      if(Array.isArray(o)){if(o.length===1)visit(o[0],level+1);return}
+      result.push(o);
+      for(const k of ['data','result','response','body','payload','pnrDetails','pnrData','pnrResponse','pnrStatus','pnrEnquiryResponse','bookingDetails','ticketDetails','journeyDetails','journey','ticket','details','trainDetails','trainInfo','train','pnr','route','booking'])visit(get(o,k),level+1);
+    }
+    visit(input,0);
+    return result;
+  }
+  const field=(rows,...names)=>{
+    for(const n of names)for(const obj of rows){
+      const v=get(obj,n);if(v!==undefined)return v;
+    }
+  };
+  function dateOf(v){
+    let s=clean(v);
+    if(!s)return '';
+    if(/^\d{10}(\d{3})?$/.test(s)){
+      const d=new Date(Number(s)*(s.length===10?1000:1)+330*60000);
+      return Number.isFinite(d.getTime())?d.toISOString().slice(0,10):'';
+    }
+    let m=s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?=$|\D)/);
+    let y,mo,d;
+    if(m)[,y,mo,d]=m;
+    else{
+      m=s.match(/^(\d{1,2})[-/ .]([A-Za-z]{3,9}|\d{1,2})[-/ ,]+(\d{4})(?=$|\D)/);
+      if(!m)return '';
+      [,d,mo,y]=m;
+      if(/\D/.test(mo))mo='jan feb mar apr may jun jul aug sep oct nov dec'.split(' ').indexOf(mo.toLowerCase().slice(0,3))+1;
+    }
+    const day=[y,String(mo).padStart(2,'0'),String(d).padStart(2,'0')].join('-');
+    const date=new Date(day+'T00:00:00Z');
+    return Number.isFinite(date.getTime())&&date.toISOString().startsWith(day)?day:'';
+  }
+  function timeOf(v){
+    const m=clean(v).match(/(?:^|T|\s)(\d\d?):([0-5]\d)(?::\d\d)?\s*(a\.?m\.?|p\.?m\.?)?$/i);
+    if(!m||+m[1]>23||(m[3]&&(!+m[1]||+m[1]>12)))return '';
+    return String(m[3]?(+m[1]%12+(/^p/i.test(m[3])?12:0)):+m[1]).padStart(2,'0')+':'+m[2];
+  }
+  const known={'1A':'First AC','2A':'AC 2 tier','3A':'AC 3 tier','3E':'AC 3 economy','SL':'Sleeper','2S':'Second sitting','CC':'AC chair car','EC':'Executive chair car','FC':'First class','EV':'Vistadome AC','EA':'Anubhuti'};
+  function className(v){
+    const s=safe(get(v,'code','classCode','name')??v).toUpperCase();
+    if(!/^[A-Z0-9 ()/.-]{1,38}$/.test(s))return '';
+    return Object.hasOwn(known,s)?s+' · '+known[s]:s;
+  }
+  function station(v){
+    const s=safe(get(v,'stationCode','stnCode','code','station','id')??v).toUpperCase();
+    const code=s.match(/\(([A-Z][A-Z0-9]{0,5})\)\s*$/)?.[1]||
+      s.match(/^([A-Z][A-Z0-9]{0,5})\s*[-:–]\s*.+$/)?.[1]||
+      s.match(/.+\s[-–]\s*([A-Z][A-Z0-9]{0,5})$/)?.[1]||
+      s.match(/^[A-Z][A-Z0-9]{0,5}$/)?.[0]||'';
+    return ['NULL','UNKNOWN','NA','NONE'].includes(code)?'':code==='JHS'?'VGLJ':code;
+  }
+  function chartOf(v){
+    if(v===true||v===1)return 'Prepared';
+    if(v===false||v===0)return 'Not prepared';
+    const s=safe(v);
+    if(/^(?:false|n|0|no|not prepared|chart not prepared)$/i.test(s))return 'Not prepared';
+    if(/^(?:true|y|1|yes|prepared|chart prepared)$/i.test(s))return 'Prepared';
+    return /chart|prepared|final|pending/i.test(s)?s.slice(0,46):'';
+  }
+  function passenger(row){
+    const cur=get(row,'currentStatus','current','cnfStatus','reservationStatus','status','seatStatus','statusNow','currStatus','presentStatus','currentReservationStatus','currentStatusCode','currentTicketStatus');
+    const orig=get(row,'bookingStatus','booked','booking','initialStatus','bookingStatusCode','bookingStatusAtBooking');
+    const status=(raw,detail)=>{
+      const s=safe(get(raw,'status','code','statusCode','statusType','details','text')??raw).toUpperCase();
+      const extra=safe(detail??get(raw,'statusDetails','details','number','position')).toUpperCase();
+      const format=v=>/^[A-Z0-9.,() /_:#-]{1,65}$/.test(v)&&/^(?:CNF|CONFIRM|RAC|[A-Z]*WL|WAIT|W\/L|CAN|WEBCAN|REGRET|RELEASE|MOD|UPG|NR|RQ|TDR|NO ROOM|NOSB|REBOOK|ALT|RESV|R#|CHART|DROPPED)/.test(v);
+      if(format(extra)&&(!format(s)||extra.startsWith(s)&&extra.length>=s.length))return extra;
+      if(format(s))return s+(/^\d{1,4}$/.test(extra)&&!/\d/.test(s)?' '+extra:'');
+      return '';
+    };
+    const current=status(cur??(typeof row==='string'?row:null),get(row,'currentStatusDetails','currentStatusDetail','currentWlNo','currentStatusNumber','currentStatusNo','statusDetails'));
+    const booking=status(orig,get(row,'bookingStatusDetails','bookingStatusDetail','bookingStatusNumber','bookingStatusNo','bookingWlNo'));
+    const seatPart=(v,re)=>{const s=safe(v).toUpperCase();return re.test(s)&&!['0','NA','NULL','NONE','NOSB'].includes(s)?s:''};
+    const parsed=current.match(/^(?:CNF|CONFIRMED|RAC)[\s,/-]+([A-Z]{1,4}\d{0,3})[\s,/-]+(\d{1,3})(?:[\s,/-]+([A-Z]{1,4}))?/);
+    const coach=seatPart(get(row,'currentCoachId','currentCoachNumber','currentCoach','currentCoachNo','coachNo','coachNumber','coachId','coach','allocatedCoach')??get(cur,'coach','coachId','coachNo')??parsed?.[1],/^[A-Z0-9]{1,6}$/);
+    const berth=seatPart(get(row,'currentBerthNo','currentBerthNumber','currentSeatNo','seatNo','seatNumber','berthNo','berthNumber','berth','seat','allocatedBerth')??get(cur,'berth','berthNo','seatNo','seat')??parsed?.[2],/^[1-9]\d{0,2}[A-Z]?$/);
+    const type=seatPart(get(row,'currentBerthCode','currentBerthType','berthCode','berthType','seatType','currentSeatType')??get(cur,'berthCode','berthType','type')??parsed?.[3],/^[A-Z ]{1,17}$/);
+    const cl=className(get(row,'currentClass','currentClassCode','classCode','journeyClass','travelClass','class'));
+    const blocked=/^(?:CAN|WEBCAN|MOD|REGRET|[A-Z]*WL|WAIT|W\/L|RELEASE|DROPPED)/.test(current);
+    const details=blocked?'':[coach?'Coach '+coach:'',berth?'Seat '+berth:'',type].filter(Boolean).join(' · ');
+    const sn=trim(get(row,'passengerSerialNumber','passengerSlNo','passengerSerialNo','passengerNumber','passengerNo','serialNumber','serialNo','sno','passengerIndex','paxNo'));
+    return {current,booking,details,cl,key:/^[0-9]{1,2}$/.test(sn)?String(+sn):''};
+  }
+  function rejected(data){
+    if(!data||typeof data!=='object')return true;
+    return [data,data.data,data.result].some(d=>d&&typeof d==='object'&&(
+      d.success===false||d.ok===false||d.status===false||d.success==='false'||/^(failed|failure|error|invalid|not found|false)$/i.test(clean(d.status))||
+      (d.error&&!['0','false'].includes(String(d.error)))||+d.statusCode>=400));
+  }
+  function normalize(data,expected){
+    if(rejected(data))throw Error('NOT_FOUND');
+    const rows=layers(data),f=(...a)=>field(rows,...a);
+    for(const r of rows)for(const k of ['pnr','pnrNumber','pnrNo']){
+      const v=get(r,k);if(pnr(v)&&pnr(v)!==expected)throw Error('MISMATCH');
+    }
+    const rawTrain=f('trainNumber','trainNo','trainNum','trainId','trnNo','trnNum','trainCode','trno','train');
+    const train=clean(get(rawTrain,'number','no','code','id')??rawTrain).toUpperCase();
+    const id=train.match(/^(\d{5}[A-Z]?)(?:$|\s|[-/])/i)?.[1]||(/^\d{4}$/.test(train)?'0'+train:'');
+    const name=safe(f('trainName','trnName','trainNameEn')??get(rawTrain,'name','trainName')).slice(0,65);
+    const from=station(f('fromStationCode','sourceStationCode','fromStnCode','fromCode','fromStation','fromStn','from'));
+    const board=station(f('boardingPointCode','boardingStationCode','boardingStnCode','boardingCode','boardStationCode','boardingPoint','boardingStation','boardStation','boardingStn','boardStn','boarding','board','boardingAt'));
+    const dest=station(f('reservationUptoCode','reservedUptoCode','reservationUpto','reservedUpto','reservationUpToStation','toStationCode','toStnCode','toCode','toStation','toStn','to','destinationCode','destinationStation','destination'));
+    const origin=station(f('trainOriginCode','originStationCode','trainSourceStationCode','trainSource','trainOrigin'));
+    const startDate=dateOf(f('trainStartDate','trainSourceDate','trainOriginDate','originDate','sourceDate','sourceDoj','trainDepartureDate','startDateOfTrain','dateOfTrainStart','trainStartDt','trainDate'));
+    const boardDate=dateOf(f('boardingDate','boardingDateTime','boardingStationDate','boardingDoj','dateOfBoarding','dateOfJourney','journeyDate','doj','departureDate','date'));
+    const boardTime=timeOf(f('boardingTime','boardingDateTime','boardingStationTime','departureTime','scheduledDepartureTime','trainBoardingTime','deptTime','departure'));
+    let cl=className(f('journeyClass','travelClass','bookingClass','classCode','travelClassCode','reservedClass','reservationClass','trainClass','cls','class'));
+    const chart=chartOf(f('chartStatus','chartingStatus','isChartPrepared','chartPrepared','isCharted','charting','chart'));
+    const raw=f('passengerList','passengers','passengerDetails','paxList','paxDetails','passengerStatusList','passengerStatus','passengerInfo','pax','passenger','passengerData','seatDetails','passengerDetailsList','passengerStatuses');
+    let list=Array.isArray(raw)?raw:raw&&typeof raw==='object'&&Object.keys(raw).every(k=>/^(?:passenger|pax)?\s*\d+$/i.test(k))?Object.values(raw):raw?[raw]:[];
+    if(!list.length)list=rows.filter(row=>get(row,'currentStatus','bookingStatus','currentStatusDetails','currentCoachId')!=null).slice(0,1);
+    const people=list.slice(0,12).map(passenger);
+    if(!cl&&people.length&&people.every(p=>p.cl===people[0].cl))cl=people[0].cl;
+    const cancelled=people.length>0&&people.every(p=>/^(CAN|WEBCAN|MOD)/.test(p.current))||
+      /^(cancelled|canceled|can)$/i.test(trim(f('ticketStatus','trainStatus','bookingState','reservationState')))||f('isCancelled','cancelled')===true;
+    if(!people.some(p=>p.current||p.booking||p.details)&&!(id&&(cl||board||from||boardDate||chart)))throw Error('NO_DATA');
+    return {id,name,board,from,dest,origin,startDate,boardDate,boardTime,cl,chart,people,cancelled};
+  }
+  function botLink(data,secret){
+    const options=[];
+    for(const o of layers(data)){
+      for(const k of ['telegramLink','telegramUrl','botUrl','botLink','telegramBotUrl','telegramBotLink','url','link','verificationLink','deepLink','inviteLink','startLink','data','result','telegram']){
+        const url=trim(get(o,k));if(url)options.push(url);
+      }
+    }
+    for(const candidate of options){
+      try{
+        const url=new URL(candidate);
+        if(url.protocol!=='https:'||!['t.me','telegram.me'].includes(url.hostname)||url.username||url.password||url.port||url.hash)continue;
+        if(!/^\/[A-Za-z][A-Za-z0-9_]{1,42}bot\/?$/i.test(url.pathname)||!(/^\?start=[A-Za-z0-9_-]{1,128}$/.test(url.search)))continue;
+        if(url.href.includes(secret))continue;
+        return url.href;
+      }catch{}
+    }
+    return '';
+  }
+  return {pnr,dateOf,normalize,botLink,rejected};
+})();
+if(typeof module!=='undefined')module.exports=RailTicket;
+
+
+
+/* Helpers for user-opened train reports, saved estimates and optional external alerts.
+   This module does not make network requests or initiate a subscription. */
+const RailUpdates = (()=>{
+  'use strict';
+  const MIN=60000,DAY=1440*MIN;
+  const trainNumber=id=>typeof id==='string'&&/^\d{5}[A-Z]?$/.test(id);
+  const stationCode=id=>typeof id==='string'&&/^[A-Z][A-Z0-9]{0,5}$/.test(id);
+  const route=t=>t&&[t.id,t.board,t.dest||''].join('/');
+  const valid=t=>!!(t&&!t.demo&&trainNumber(t.id)&&stationCode(t.board)&&(!t.dest||stationCode(t.dest)));
+  const dated=t=>valid(t)&&/^\d{4}-\d\d-\d\d$/.test(t.date)&&Number.isFinite(Date.parse(t.date));
+  const same=(a,b)=>valid(a)&&valid(b)&&route(a)===route(b);
+  const sameRun=(a,b)=>same(a,b)&&a.date===b.date;
+  const running=t=>['scheduled','running','board'].includes(t?.state);
+  const openTrain=t=>valid(t)?'https://trainlivestatus.com/train/'+t.id:null;
+  function whatsapp(t){
+    if(!valid(t)||t.id.length!==5)return null;
+    return 'https://wa.me/918439031324?text='+encodeURIComponent('Track '+t.id+' TrainLiveStatus');
+  }
+  const stopWhatsApp='https://wa.me/918439031324?text=STOP';
+  // Offer the selected journey and up to ten favourites. Never prefill a sample trip.
+  function choices(active,saved){
+    const trips=valid(active)?[active]:[];
+    for(const t of saved.slice(0,10))if(valid(t)&&!trips.some(v=>same(v,t)))trips.push(t);
+    return trips;
+  }
+  function revisit(t,{on,paused,busy,visible,online,previous=0},now=Date.now()){
+    if(!on||paused||busy||!visible||!online||!dated(t)||(!running(t)&&t.state!=='arrived'))return false;
+    if(!Number.isFinite(t.checked)||now-t.checked<5*MIN||now-t.checked>=DAY||now-previous<5*MIN)return false;
+    if(t.eta&&t.eta<now-2*60*MIN)return false;
+    return true;
+  }
+  // Each saved route has at most one countdown. The train's origin date identifies its run.
+  function allowed(t,now){
+    return dated(t)&&Number.isFinite(t.checked)&&t.checked<=now+MIN&&now-t.checked<DAY&&
+      Number.isFinite(t.eta)&&t.eta>now-MIN&&t.eta<=now+2*DAY;
+  }
+  function compact(list,saved,now=Date.now()){
+    if(!Array.isArray(list))return [];
+    return saved.slice(0,10).flatMap(s=>{
+      const t=list.find(v=>allowed(v,now)&&same(s,v));
+      return t?[{...s,date:t.date,checked:t.checked,eta:t.eta,sent:!!t.sent}]:[];
+    });
+  }
+  function record(list,saved,t,now=Date.now()){
+    let next=compact(list,saved,now);
+    if(!dated(t)||!Number.isFinite(t.checked)||!saved.some(s=>same(s,t)))return next;
+    const prior=next.find(v=>same(v,t));
+    if(prior&&prior.checked>t.checked)return next;
+    next=next.filter(v=>!same(v,t));
+    if(t.verifiedStop!==true||t.stale||!running(t)||!allowed(t,now))return next;
+    if(t.state==='running'&&t.reportedAt&&(now-t.reportedAt>15*MIN||t.reportedAt>now+2*MIN))return next;
+    const fired=sameRun(prior,t)&&prior.sent;
+    return compact(next.concat({...t,sent:fired}),saved,now);
+  }
+  function nextReminder(list,active,minutes,now=Date.now()){
+    const due=t=>minutes?t.eta>now&&t.eta-now<=minutes*MIN:t.eta<=now&&t.eta>now-MIN;
+    return list.filter(t=>allowed(t,now)&&!t.sent&&!sameRun(t,active)&&due(t))
+      .sort((a,b)=>a.eta-b.eta)[0];
+  }
+  // Use just this boarding station's next six hours. Treat an absent entry as unknown.
+  function stationEstimates(R,raw,trip,saved,timers,now=Date.now()){
+    const data=raw?.data??raw?.result??raw?.response??raw;
+    if(!valid(trip)||R.normalizeStation(data?.station?.code)!==trip.board)return [];
+    const rows=R.candidates(raw,{id:trip.id,board:trip.board,boardName:trip.boardName},[],now,6);
+    return rows.flatMap(row=>{
+      const s=saved.find(s=>s.id===row.id&&s.board===trip.board);
+      if(!s||row.requiresConfirmation||row.eta<=now||row.reportedAt&&now-row.reportedAt>15*MIN)return [];
+      const previous=timers.find(t=>same(s,t)&&t.eta>now);
+      const wanted=previous?.date||R.istDate(now+(s.offset||0)*DAY);
+      if(row.date!==wanted)return [];
+      return [{...row,...s,date:row.date,verifiedStop:true}];
+    });
+  }
+  return {valid,same,sameRun,openTrain,whatsapp,stopWhatsApp,choices,revisit,compact,record,nextReminder,stationEstimates};
+})();
+if(typeof module!=='undefined')module.exports=RailUpdates;
+
+
 (()=>{
 'use strict';
 const $=s=>document.querySelector(s);
 const {MIN,DAY,prettyDate,clock,istDate,duration,stationName,baseTrain,normalizeStation}=Rail;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const glyph={
+  ticket:'<path d="M3 5h18v4a3 3 0 0 0 0 6v4H3v-4a3 3 0 0 0 0-6Z M15 5v2m0 4v2m0 4v2"/>',
+  external:'<path d="M13 4h7v7M20 4 9 15M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/>',
+  chat:'<path d="M4 16a9 9 0 1 1 4 4l-5 1 1-5Z"/><path d="M8 10h8m-8 4h5"/>',
   radar:'<circle cx="12" cy="12" r="9"/><path d="M17 12a5 5 0 1 1-5-5m0 5 7.5-7.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
   bookmark:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"/>',
   bell:'<path d="M4 17c-1-1 2-2.6 2-8a6 6 0 0 1 12 0c0 5.4 3 7 2 8Z M10 20q2 2.5 4 0"/>',
@@ -1425,7 +1851,8 @@ const samples=['12002','12716','20172'];
 let sample=stored.sample!==false;
 let saved=Array.isArray(stored.saved)?stored.saved.filter(v=>Rail.number(v.id)&&Rail.code(v.board)).slice(0,10):[];
 let examples=(Array.isArray(stored.examples)?stored.examples:samples).filter(v=>samples.includes(v));
-const prefs={auto:stored.prefs?.auto!==false,desk:stored.prefs?.desk===true,...RailAlerts.settings(stored.prefs)};
+const prefs={returnRefresh:stored.prefs?.returnRefresh===true,savedTimers:stored.prefs?.savedTimers===true,auto:stored.prefs?.auto!==false,desk:stored.prefs?.desk===true,...RailAlerts.settings(stored.prefs),seconds:SeatChanges.seconds(stored.prefs?.seconds)};
+if(stored.prefs?.seconds==null&&!prefs.voice)prefs.voice='en-IN';
 const tripId=t=>t?[t.id,t.date,t.board,t.dest||''].join('.'):'';
 const singleFile=document.documentElement.hasAttribute('data-single-file');
 const canUseWorker=()=>!singleFile&&location.protocol==='https:'&&'serviceWorker'in navigator;
@@ -1440,13 +1867,15 @@ const armSound=()=>{if(prefs.sound||prefs.voice)RailPlayer.arm()};
 document.addEventListener('click',armSound,{capture:true});
 document.addEventListener('keydown',armSound,{capture:true});
 let active=null,stopped=stored.stopped||0,backup=false,excluded=[],log=Array.isArray(stored.log)?stored.log:[],sent={},cache=new Map();
+let savedTimes=RailUpdates.compact(stored.savedTimes,saved),ringTrip=null;
 let demoStart=stored.demoStart||Date.now(),warning='',notice='',busy=false,job=0,controller=null,toastTm=null,which=null,handle=null;
 if(!stopped&&(Date.now()-demoStart>4*60*MIN||demoStart>Date.now()+MIN))demoStart=Date.now();
 const nowWatch=()=>stopped||Date.now();
 function persist(){
   try{
     const cur=active&&(!active.demo?{...active,track:active.track?.filter((_,i,arr)=>i%Math.ceil(arr.length/800)===0),stops:active.stops?.slice(0,180)}:{id:active.id,demo:true});
-    localStorage.setItem(storage,JSON.stringify({saved,sample,examples,stopped,cur,demoStart,prefs,log,backup,excluded,sent}));
+    savedTimes=RailUpdates.compact(savedTimes,saved);
+    localStorage.setItem(storage,JSON.stringify({saved,savedTimes,sample,examples,stopped,cur,demoStart,prefs,log,backup,excluded,sent}));
   }catch{$('#saveStatus').hidden=false}
 }
 function showToast(msg,action,label){
@@ -1455,12 +1884,13 @@ function showToast(msg,action,label){
   $('#toast').hidden=false;toastTm=setTimeout(()=>{$('#toast').hidden=true},5200);
 }
 function showDialog(title,html){
+  clearTicket();
   $('#toast').hidden=true;
   $('#dialogTitle').textContent=title;content.innerHTML=html;
   if(!dialog.open)dialog.showModal();
   dialog.scrollTop=0;
 }
-function close(){if(dialog.open)dialog.close()}
+function close(){clearTicket();if(dialog.open)dialog.close()}
 function logEvent(msg,push=true){
   log.unshift({at:Date.now(),text:msg});log=log.slice(0,20);
   if(!dialog.open){showToast(msg,!active?.demo&&push?'check':null,'Refresh');$('#newAlert').hidden=false}
@@ -1480,7 +1910,7 @@ function deviceNotice(msg){
   }
 }
 function dismissAlerts(){
-  silence();
+  if(ringKind!=='seat')silence();
   handle?.close();handle=null;
   if(canUseWorker())navigator.serviceWorker?.getRegistration?.().then(r=>r?.getNotifications?.({tag:'railwatch'})).then(items=>items?.forEach(n=>n.close())).catch(()=>{});
   $('#newAlert').hidden=true;
@@ -1511,6 +1941,7 @@ if(sample){
 }else if(saved.length)active={...saved[0],date:istDate(Date.now()+(saved[0].offset||0)*DAY),state:'ready'};
 if(active){backup=!!stored.backup;excluded=stored.excluded||[];sent=stored.sent||{}}
 if(stopped&&active?.demo)active=demo(active.id);
+if(active&&!sample&&active.checked)rememberEstimate(active);
 function currentList(){return sample?examples.map(id=>demo(id)):saved.map(r=>{
   const c=cache.get(r.id);
   return c?.board===r.board&&c.dest===r.dest&&c.checked>Date.now()-10*MIN?c:r;
@@ -1575,7 +2006,7 @@ function renderActive(){
     map.clear();
     const error=t.state==='error',ready=t.state==='ready';
     const title=busy?'Checking train '+t.id+'…':error?'Live status unavailable':ready?'Ready to track':invalid?trainStatus(t)[0]:'No position reported';
-    const sub=busy?'Looking up '+t.boardName+' and the current train report.':error?warning||'The data service did not return a verified report.':ready?'Check the latest run for your boarding station.':noteText[t.state]||'The service has no map coordinates for this run. You can still use the station information below.';
+    const sub=busy?'Looking up '+t.boardName+' and the current train report.':error?warning||'The data service did not return a verified report.':ready?'Check the latest run for your boarding station.':noteText[t.state]||'There are no map coordinates for this run. You can still use the station information below.';
     $('#map').innerHTML='<div class="offline">'+icon(busy?'refresh':error?'cloud':'train',busy?'spin':'')+'<h3>'+esc(title)+'</h3><p>'+esc(sub)+'</p>'+
       (busy?button('cancelJob','Cancel',null,'btn'):('<div class="row" style="gap:15px">'+(!stopped?button('check',error?'Retry live':'Check live','refresh','btn secondary'):'')+official+'</div>'))+'</div>';
   }else map.render(t,{paused:!!stopped,failed:!!warning||!!stale});
@@ -1588,7 +2019,8 @@ function renderActive(){
   $('#stats').innerHTML='<div class="summary">'+stat('Boarding station','pin',boarding)+stat(isOrigin?'Departure':'Arrival time','clock',eta)+stat(isOrigin?'Leaves in':'Arrives in','timer','<span id="left">'+esc(timeLeft(t))+'</span>','eta')+stat('Platform','platform',esc(t.pf||'—'))+'</div>'+
     (msg?'<div class="message '+(stopped||(!warning&&t.state!=='passed'&&!stale)?'ok':'')+'">'+esc(msg)+'</div>':'');
   $('#actions').innerHTML='<div class="actions">'+(!stopped?button('miss',t.state==='passed'||invalid?'Find next train':'I missed it','missed','btn secondary',busy?'disabled':''):'')+
-    button('stop',stopped?'Resume updates':'Stop updates',stopped?'play':'stop',stopped?'btn primary':'btn danger')+button('route','View route','route','link')+'</div>';
+    button('stop',stopped?'Resume updates':'Stop updates',stopped?'play':'stop',stopped?'btn primary':'btn danger')+button('route','View route','route','link')+'</div>'+
+    (stopped?'<div class="siteOnly">RailWatch is paused. '+button('manageExternal','Stop external alerts',null,'link')+'</div>':'');
 }
 function listHtml(list){
   if(!list.length)return '<div class="empty">'+icon('bookmark')+'Save trains here for quick access to your boarding stations.</div>';
@@ -1597,12 +2029,12 @@ function listHtml(list){
     const [status,c]=trainStatus(t);
     const line=t.eta&&!['passed','cancelled'].includes(t.state)?'<span>'+clock(t.eta)+'</span><span class="sep"></span><span class="'+(c==='late'?'delayed':c?'quiet':'good')+'">'+esc(status)+'</span>':'<span class="quiet">'+(t.state&&t.state!=='ready'?esc(status):'Check live status')+'</span>';
     return '<div class="trainRow '+(activeRow?'selected':'')+'"><button type="button" class="pick" data-act="pick" data-id="'+t.id+'" aria-pressed="'+activeRow+'"><span class="miniIcon">'+icon('train')+'</span><span class="desc"><span class="rowName">'+esc(t.name)+'</span>'+
-      '<span class="mini">'+t.id+'<span>·</span>'+esc(t.boardName)+'</span><span class="rowMeta">'+line+'</span></span></button>'+ib('options','Options for '+t.id,'dots','round','data-id="'+t.id+'"')+'</div>';
+      '<span class="mini">'+t.id+'<span>·</span>'+esc(t.boardName)+'</span><span class="rowMeta">'+line+timerLabel(t)+'</span></span></button>'+ib('options','Options for '+t.id,'dots','round','data-id="'+t.id+'"')+'</div>';
   }).join('')+'</div>';
 }
 function renderSide(){
   const list=currentList(),next=suggested(),at=esc(active?.boardName||'your station');
-  $('#saved').innerHTML='<div class="titleRow"><h2>Saved trains <span class="counter">'+list.length+' / 10</span></h2>'+button('add','Add train','plus','link')+'</div>'+listHtml(list)+
+  $('#saved').innerHTML='<div class="titleRow"><h2>Saved trains <span class="counter">'+list.length+' / 10</span></h2>'+button('add','Add train','plus','link')+'</div>'+autoEntry()+listHtml(list)+
     (sample&&list.length?'<div class="legend">Sample trains · '+button('clearExamples','Clear samples',null,'link')+'</div>':'');
   let text=stopped?'Updates are stopped. Your saved trains are still here.':prefs.auto?'If you miss your train, track the next one arriving at '+at+'.':'Use “I missed it” to review the next train before switching.';
   if(backup&&!stopped)text=['passed','arrived'].includes(active?.state)?'The replacement has reached your station. Reminders have ended.':'Following the replacement to '+at+'. Alerts end when it arrives.';
@@ -1610,9 +2042,9 @@ function renderSide(){
     (next&&!stopped?'<div class="next"><div><span>Next up</span><b>'+esc(next.name)+'</b></div><b>'+clock(next.eta)+'</b></div>':'');
   $('#sourceNote').innerHTML=icon('info')+(sample?'Demo times and positions are simulated. Search for a train to check live status.':'Times in IST. Reports via <a href="https://loko.devh.in" rel="noopener" target="_blank">Loko</a>. Confirm travel details with Indian Railways.');
 }
-function render(){renderActive();renderSide();persist()}
+function render(){savedTimes=RailUpdates.compact(savedTimes,saved);renderActive();renderSide();persist()}
 function focusActive(){if($('#active').getBoundingClientRect().top>innerHeight*.43||$('#active').getBoundingClientRect().top<0)$('#active').scrollIntoView({block:'start'})}
-/* Loko lookups require a user action. The countdown never polls the data service. */
+/* Reports follow a search, an explicit check, or an opted-in visit. Timers cannot call the API. */
 const provider='https://lokox.devh.in/api/v1/';
 const lastPath=new Map();
 async function api(path,body,signal,timeout=17000){
@@ -1678,21 +2110,46 @@ async function fetchTrip(p,signal){
   }
   return parsed;
 }
-async function track(input,{refresh=false,replace=false,auto=false}={}){
-  close();map.exit();
+async function track(input,{refresh=false,replace=false,auto=false,returning=false}={}){
+  if(!returning){close();map.exit()}
   const p={...pref(input),date:input.date||istDate()};
   const previous=active;
   const keep=refresh&&!previous?.demo&&previous?.id===p.id&&previous?.board===p.board&&previous?.date===p.date;
   const seq=begin(),sig=controller.signal;
   if(!keep)choose({...p,state:'ready'},replace);
   else {stopped=0;warning='';notice=''}
-  render();focusActive();
+  render();if(!returning)focusActive();
   try{
-    const report=await fetchTrip(p,sig);
+    const together=returning&&saved.some(s=>s.id!==p.id&&s.board===p.board);
+    const group=together?api('station/live',{station:p.board,hrs:6},sig,6000).catch(()=>null):null;
+    const [result,nearby]=await Promise.allSettled([fetchTrip(p,sig),group]);
+    if(job!==seq)return;
+    const board=nearby.value;
+    if(board){
+      try{
+        for(const estimate of RailUpdates.stationEstimates(Rail,board,p,saved,savedTimes)){
+          rememberEstimate(estimate);
+          if(cache.get(estimate.id)?.board===p.board)cache.delete(estimate.id);
+        }
+      }catch{/* A missing station estimate must never hide an individual report. */}
+    }
+    if(result.status==='rejected')throw result.reason;
+    const report=result.value;
     if(job!==seq)return;
     active=report;cache.set(report.id,report);
+    rememberEstimate(report);
+    const priorReminder=savedTimes.find(t=>t.sent&&RailUpdates.sameRun(report,t));
+    if(priorReminder)sent.soon=true;
+    if(returning&&previous.checked&&report.verifiedStop){
+      const changes=[];
+      if(report.state==='cancelled')changes.push('service cancelled');
+      if(report.pf&&previous.pf&&report.pf!==previous.pf)changes.push('platform '+report.pf+' (was '+previous.pf+')');
+      if(report.eta&&previous.eta&&Math.abs(report.eta-previous.eta)>=MIN)
+        changes.push('expected at '+clock(report.eta)+' (was '+clock(previous.eta)+')');
+      if(changes.length)logEvent('Train '+report.id+' · '+changes.join(' · ')+'.',false);
+    }
     if(report.state==='passed'&&auto&&prefs.auto&&!backup){
-      busy=false;render();return miss();
+      busy=false;render();return miss(!p.dest?board:null);
     }
     if(replace)notice='Now tracking the next train to '+p.boardName+'.';
   }catch(e){
@@ -1706,6 +2163,7 @@ async function track(input,{refresh=false,replace=false,auto=false}={}){
 }
 function switchTo(t){
   const prev=active;
+  markEstimate(prev);
   if(!excluded.includes(prev.id))excluded.push(prev.id);
   backup=true;
   if(t.demo){
@@ -1713,21 +2171,22 @@ function switchTo(t){
     notice='Switched to '+t.name+'. Updates end at '+t.boardName+'.';render();
     logEvent('Demo · Now tracking '+t.id+' to '+t.boardName+'.',false);
   }else{
-    stopJob();choose(t,true);cache.set(t.id,t);
+    stopJob();choose(t,true);cache.set(t.id,t);rememberEstimate(t);
     notice='Following '+t.id+' to '+t.boardName+'. '+reportText(t);render();
     logEvent('Now tracking '+t.id+' · '+t.boardName+' at '+clock(t.eta)+'.');
   }
 }
-async function miss(){
+async function miss(knownBoard=null){
   if(!active||busy||stopped)return;
   const from=active;
+  markEstimate(from);persist();
   const skip=[...excluded,from.id];let next=suggested(),failure='';
   if(!from.demo){
     const seq=begin(),sig=controller.signal;
     $('#actions').innerHTML='<div class="actions">'+button('cancelJob','Cancel search','close')+button('stop','Stop updates','stop','btn danger')+'</div>';
     $('#stats').innerHTML='<div class="summary"><div class="hint">'+icon('refresh','spin')+'Looking for the next train at '+esc(from.boardName)+'…</div></div>';
     try{
-      const board=await api('station/live',{station:from.board,hrs:6,...(from.dest?{d:from.dest}:{})},sig);
+      const board=knownBoard||await api('station/live',{station:from.board,hrs:6,...(from.dest?{d:from.dest}:{})},sig);
       if(job!==seq)return;
       const list=Rail.candidates(board,from,skip,Date.now(),6);
       const first=Rail.pickNext(list,from,skip);
@@ -1763,7 +2222,7 @@ async function miss(){
   showDialog('Next train at '+next.boardName,'<p>'+(next.demo?'Demo · ':'')+'Expected at '+clock(next.eta)+(next.pf?', platform '+esc(next.pf):'')+'.</p><div class="route-title"><span class="no">'+next.id+'</span><strong>'+esc(next.name)+'</strong></div><p>'+(next.dest?'Towards '+esc(next.destName||next.dest)+'.':'No destination filter. Check the route before boarding.')+'</p><div class="btns">'+button('close','Cancel')+button('confirmNext','Track this train','train','btn primary')+'</div>');
 }
 function stop(){
-  silence();close();
+  if(!stopped)endSeat(false);silence();close();
   if(!active)return;
   stopJob();
   if(stopped){
@@ -1774,16 +2233,18 @@ function stop(){
   }
   stopped=Date.now();notice='';warning='';dismissAlerts();$('#toast').hidden=true;
   if(active.demo)active=demo(active.id);
-  render();showToast('RailWatch alerts stopped. Manage any imported reminder in your calendar.');
+  render();showToast('RailWatch stopped. Other services are separate.','manageExternal','How to stop them');
 }
 let lastMinute=-1,lastBar='';
 function tick(){
+  monitorBells();
   const now=Date.now(),minute=Math.floor(now/MIN);
   if(minute!==lastMinute){
     $('#time').textContent=clock(now);lastMinute=minute;
     if(active?.checked&&!sample&&!busy&&!stopped&&now-active.checked>=10*MIN&&!$('#map').classList.contains('full')&&!$('#top').textContent.includes('Last report'))render();
   }
   if(stopped||busy||!active)return;
+  if((prefs.savedTimers||prefs.returnRefresh)&&!sample)updateTimerLabels(now);
   let t=active;
   if(t.demo){
     const d=demo(t.id);
@@ -1793,28 +2254,31 @@ function tick(){
   if(t.state==='passed'&&t.demo&&!sent.switch&&prefs.auto&&!backup){
     sent.switch=true;persist();miss();return;
   }
-  const event=RailAlerts.plan(t,prefs,sent,now);
+  if($('#ring').open)return;
+  const event=t.stale?null:RailAlerts.plan(t,prefs,sent,now);
   if(event){
-    RailAlerts.mark(sent,event);persist();
+    RailAlerts.mark(sent,event);if(sent.soon||sent.due||sent.arrived)markEstimate(t);persist();
     announce(t,event);
     if(event.kind==='arrived'&&backup){notice='Your replacement has arrived. Arrival alerts have ended.';render()}
   }
+  if(!event)savedAlarm(now);
   alertBar();
 }
 function saveTrip(t,replaceId){
   try{saved=Rail.saveInto(saved,pref(t),replaceId)}
   catch(e){showToast(e.message==='DUPLICATE'?'This train is already saved.':'You can save up to 10 trains. Remove one to add another.');return false}
-  persist();return true;
+  rememberEstimate(t);persist();return true;
 }
 function openMenu(t){
   which=t;
-  showDialog('Train '+t.id,'<p>'+esc(t.name)+' · '+esc(t.boardName)+'</p><div class="menuList">'+button('menuPick',t.demo?'View demo trip':'Track this train','train','')+(t.demo?button('liveDemo','Check live status','refresh',''):'')+button('editWhich','Edit station or date','edit','')+button('remove','Remove from saved','trash','remove')+'</div>');
+  showDialog('Train '+t.id,'<p>'+esc(t.name)+' · '+esc(t.boardName)+'</p><div class="menuList">'+button('menuPick',t.demo?'View demo trip':'Track this train','train','')+(t.demo?button('liveDemo','Check live status','refresh',''):button('updatesFor','Automatic updates','bell',''))+button('editWhich','Edit station or date','edit','')+button('remove','Remove from saved','trash','remove')+'</div>');
 }
 function remove(t){
   close();
   if(t.demo)examples=examples.filter(v=>v!==t.id);
   else saved=saved.filter(v=>v.id!==t.id);
-  render();showToast('Removed '+t.id+' from saved trains.');
+  if(ringTrip&&RailUpdates.same(t,ringTrip))silence();
+  render();showToast('Removed '+t.id+' from saved trains. External alerts are separate.','manageExternal','Manage');
 }
 function startDemo(){
   stopJob();close();demoStart=Date.now();examples=samples.slice();stopped=0;choose(demo(samples[0]));render();focusActive();
@@ -1823,7 +2287,8 @@ function pick(t){
   if(!t)return;
   close();
   if(t.demo){stopJob();stopped=0;choose(demo(t.id));render();focusActive();return}
-  track({...t,date:istDate(Date.now()+(t.offset||0)*DAY)});
+  const when=savedTimes.find(s=>RailUpdates.same(t,s)&&s.eta>Date.now());
+  track({...t,date:when?.date||istDate(Date.now()+((saved.find(s=>s.id===t.id)||t).offset||0)*DAY)});
 }
 function clearSamples(){
   sent={};
@@ -1865,6 +2330,7 @@ function bind(input){
     const q=input.value.trim(),token=seq;
     const selected=selection.get(input);
     if(selected?.text===input.value){input.select();return}
+    if(q.replace(/\D/g,'').length>5){present([],'Use Check PNR for a reserved ticket.');return}
     const items=Rail.matches(type,q);
     const exact=items.some(t=>t.id.toLowerCase()===q.toLowerCase()||t.name.toLowerCase()===q.toLowerCase());
     const search=q.length>=2&&!exact&&items.length<4;
@@ -1900,6 +2366,7 @@ function readField(input){
   const q=input.value.trim();
   if(!q&&!input.required)return null;
   if(selection.get(input)?.text===q)return selection.get(input).item;
+  if(q.replace(/\D/g,'').length>5){input.setCustomValidity('Use Check PNR for a reserved ticket.');input.reportValidity();return null}
   const type=input.name==='train'?'train':'station';
   const m=Rail.matches(type,q);
   const exact=m.find(v=>[v.id.toLowerCase(),v.name.toLowerCase()].includes(q.toLowerCase()));
@@ -1923,12 +2390,12 @@ function readForm(form){
   }
   return {...train,board:b.id,boardName:b.name,dest:d?.id||'',destName:d?.name||'',date:els.date?.value||istDate()};
 }
-function entry(t=null,save=true){
+function entry(t=null,save=true,reservation=null){
   if(!t&&save&&saved.length>=10){
     showDialog('10 trains saved','<p>Remove a saved train before adding another. You can still use the homepage to look up any train.</p>'+button('saved','Manage saved trains','bookmark','btn primary full'));return;
   }
   if(t&&!t.date)t={...t,date:istDate(Date.now()+(t.offset||0)*DAY)};
-  const title=!t?'Add a train':t.demo?'Track a real train':'Edit your trip';
+  const title=reservation?'Review your trip':!t?'Add a train':t.demo?'Track a real train':'Edit your trip';
   const row=(id,label,hint,i,req=true)=>'<label for="set-'+id+'">'+label+'</label><div class="field">'+icon(i)+'<input name="'+id+'" id="set-'+id+'" spellcheck="false" maxlength="80" placeholder="'+hint+'" '+(req?'required':'')+'></div>';
   showDialog(title,'<form id="entry" class="entry" autocomplete="off">'+row('train','Train','Train number or name','train')+
     row('board','Boarding station','Station name or code','pin')+
@@ -1938,8 +2405,19 @@ function entry(t=null,save=true){
     '<div id="formError" aria-live="polite"></div><div class="btns">'+button('close','Cancel')+'<button type="submit" class="btn primary">'+(save?'Save & track':'Track train')+'</button></div></form>');
   const f=$('#entry'), e=f.elements;
   for(const name of ['train','board','dest'])bind(e[name]);
-  if(t){fillField(e.train,t);fillField(e.board,{id:t.board,name:t.boardName});if(t.dest)fillField(e.dest,{id:t.dest,name:t.destName});e.board.focus()}
-  else e.train.focus();
+  if(t){
+    fillField(e.train,t);
+    if(t.board)fillField(e.board,{id:t.board,name:t.boardName});
+    if(t.dest)fillField(e.dest,{id:t.dest,name:t.destName});
+    if(!reservation)e.board.focus();
+  }else e.train.focus();
+  if(reservation){
+    e.date.value=reservation.date||'';
+    const guidance=reservation.date&&(reservation.date>e.date.max||reservation.date<e.date.min)?
+      ' Live tracking opens one day before the train starts and covers the previous five days.':' Tap the bookmark after tracking to save the route.';
+    f.insertAdjacentHTML('afterbegin','<p class="pnrReview" tabindex="-1">'+esc(reservation.note+guidance)+'</p>');
+    f.querySelector('.pnrReview').focus({preventScroll:true});
+  }
   f.onsubmit=ev=>{
     ev.preventDefault();const p=readForm(f);if(!p)return;
     if(save){
@@ -1968,12 +2446,14 @@ function route(){
   showDialog('Train route','<div class="route-title"><span class="no">'+t.id+'</span><b>'+esc(t.name)+'</b></div><p>'+(t.demo?'Sample journey · Selected stops and simulated times.':'Times in IST · Expected when available, otherwise scheduled.')+'</p>'+link+html+'<div class="btns">'+button('edit','Change trip','edit')+button('close','Done',null,'btn primary')+'</div>');
 }
 function help(){
-  showDialog('How RailWatch works','<h3>Find a train</h3><p>Search by train number or name and choose where you plan to board. The homepage checks today’s run in India. Edit the trip for trains that started earlier.</p>'+
+  showDialog('How RailWatch works','<h3>Reserved tickets</h3><p>Use Check PNR on the homepage for your own booking. After you agree, Loko receives and tracks the number. Opt in separately for messages. Review the train, boarding point and start date before tracking. If you miss the train, a suggested alternative requires its own valid ticket.</p><h3>Find a train</h3><p>Search by train number or name and choose where you plan to board. The homepage checks today’s run in India. Edit the trip for trains that started earlier.</p>'+
    '<h3>Save up to 10 trains</h3><p>Use Add train or the bookmark. Saved trains and preferences stay in this browser. Sample trips have simulated times and positions. They are kept separate from your saved trains.</p>'+
    '<h3>Read the map</h3><p>The blue marker shows the last reported position or station. The red pin is your boarding station. A dashed line between live markers shows direction only. Refresh for a new report. Coordinates and platform numbers can change.</p>'+
    '<h3>Missed a train?</h3><p>Select “I missed it” to check arrivals at your station over the next six hours. Add a destination under Edit trip to filter by direction. Without it, any onward train can be suggested. Always check the stops and your ticket.</p>'+
-   '<p>Auto-switch follows the next match when you mark a train missed or a manual refresh confirms departure. Turn it off to choose first. Stop updates pauses this trip and all alerts in RailWatch.</p>'+
-   '<h3>Data and alerts</h3><p>Open Alerts to choose a reminder time, distance, voice, sound and vibration. Tap Test alert to check your device. Distance alerts use fresh reports. A straight-line estimate can be shorter than the track distance. A due-time reminder uses the last estimate. Only a train report can confirm arrival.</p><p>Tap Refresh for new reports. Keep this page active for sound, vibration and voice alerts. Under Alerts you can also download a fixed reminder to import into your phone’s calendar. The calendar cannot follow changes to the train or to your RailWatch settings. Train and station queries go to <a href="https://loko.devh.in/terms" target="_blank" rel="noopener">Loko</a>. The default map uses route coordinates. Street map loads OpenStreetMap tiles on request. Verify trips with Indian Railways.</p>'+
+   '<p>Auto-switch follows the next match when you mark a train missed or a fresh report confirms departure. Turn it off to choose first. Stop updates pauses train alerts in this tab and ends its PNR watch. Stop Android alerts from the phone notification.</p>'+
+   '<h3>Seat change alerts</h3><p>Check your own PNR and select Watch seat changes. The first result sets a starting point. Voice alerts follow only WL to RAC, WL to confirmed and RAC to confirmed. Checks run about every five minutes while this page is visible. For a locked Android phone, use Alerts and choose Android voice alerts to start the watch in the app.</p><h3>Automatic updates</h3><p>In Alerts, choose Automatic updates to open TrainLiveStatus for an individual journey. It can send phone alerts or WhatsApp messages while RailWatch is closed. Finish setup with the provider for each trip. No train list or contact details are sent automatically. Manage these alerts separately, even if you change trains or stop in RailWatch.</p>'+
+   '<p>Refresh on return checks the selected journey when you reopen a report more than five minutes old or return after five minutes away. While you stay on the page, use Refresh for live information. Saved train reminders use the last checked estimates for saved trips in this browser. Check each trip before travelling.</p>'+
+   '<h3>Data and alerts</h3><p>Open Alerts to choose a reminder time, distance, voice, sound and vibration. Use Test train or Test seat to check your volume. Alerts repeat for 60, 90 or 120 seconds unless silenced. Distance alerts use fresh reports. A straight-line estimate can be shorter than the track distance. A due-time reminder uses the last estimate. Only a train report can confirm arrival.</p><p>Tap Refresh for new reports. Keep this page active for sound, vibration and voice alerts. Under Alerts you can also download a fixed reminder to import into your phone’s calendar. The calendar cannot follow changes to the train or to your RailWatch settings. Train and station queries go to <a href="https://loko.devh.in/terms" target="_blank" rel="noopener">Loko</a>. The default map uses route coordinates. Street map loads OpenStreetMap tiles on request. Verify trips with Indian Railways.</p>'+
    '<p>'+official+'</p>'+button('demo','Try the sample trip','train','btn secondary full'));
 }
 function alertBar(){
@@ -1981,17 +2461,175 @@ function alertBar(){
   if(!t||busy){row.hidden=true;return}
   row.hidden=false;
   const d=RailAlerts.distance(t,nowWatch());
-  const mode=stopped?'Updates stopped':t.demo?'Demo':'Manual refresh';
+  const mode=stopped?'Updates stopped':t.demo?'Demo':prefs.returnRefresh?'Refresh on return':'Manual refresh';
   const details=[prefs.minutes?prefs.minutes+' min':'At ETA',prefs.km.length?prefs.km.join(' / ')+' km':'',prefs.voice==='hi-IN'?'हिन्दी':prefs.voice?'English':''].filter(Boolean);
   const label=stopped?'Manage alerts':d?RailAlerts.summary(d):'Arrival alerts';
   const html='<span class="signal">'+icon('bell')+'</span><span class="alertHead"><b>'+esc(label)+'</b><small>'+esc(mode+(stopped?'':' · '+details.join(' · ')))+'</small></span><span class="alertEdit">Alerts '+icon('edit')+'</span>';
   if(lastBar!==html){row.innerHTML=html;lastBar=html}
 }
+/* One explicitly requested seat watch per tab. Cleared on Stop, expiry or
+   navigation. Membership, PNR and passenger observations never enter storage. */
+let watch=null,ringKind='',waitingSeats=[];
+const INTERVAL=5*MIN;
+function closeBell(){
+  $('#ring').close();ringKind='';ringTrip=null;$('#ringContent').replaceChildren();
+  if(waitingSeats.length)queueMicrotask(flushSeats);
+}
+function runBell(kind,voiceLine,test){
+  ringKind=kind;
+  const warn=RailPlayer.play(prefs,voiceLine,test,closeBell);
+  return '<div class="alarmMeter"><span>Repeating alert</span><b id="bellLeft">'+prefs.seconds+' s</b></div>'+
+    (warn?'<div class="message">'+esc(warn)+'</div>':'');
+}
+function seatBell(changes,test=false){
+  if(!test&&$('#ring').open){waitingSeats.push(...changes);return}
+  if(test&&$('#ring').open)return;
+  const msg=SeatChanges.words(changes,prefs.voice);
+  const title=changes.length===1&&changes[0].to==='RAC'?'Moved to RAC':changes.every(c=>c.to==='CNF')?'Booking confirmed':'Booking update';
+  const lead=test?(prefs.voice==='hi-IN'?'परीक्षण। ':'Test alert. '):'';
+  $('#ringContent').innerHTML='<div class="ringSymbol">'+icon('ticket')+'</div><div class="ringTag">'+
+    (test?'TEST · SAMPLE RESERVATION':'RESERVATION UPDATE')+'</div><h2 id="ringTitle">'+title+'</h2>'+
+    '<p class="upgradeText">'+esc(msg.body)+'</p>'+runBell('seat',lead+msg.speech,test)+
+    '<div class="ringButtons">'+button('silence',test?'End test':'Silence','bell','btn primary')+
+    (!test&&watch?button('endSeat','Stop PNR alerts','stop','btn danger'):'')+'</div>'+
+    '<small>'+(test?'No PNR was used.':'Check the latest status on Indian Railways before boarding.')+'</small>';
+  $('#ring').showModal();
+}
+function flushSeats(){
+  if(waitingSeats.length&&!$('#ring').open)seatBell(waitingSeats.splice(0));
+}
+function endSeat(tell=true,keepBell=false){
+  const s=watch;watch=null;
+  if(s){s.abort?.abort();s.code='';s.people=[]}
+  if(!keepBell){
+    waitingSeats.length=0;
+    if(ringKind==='seat')silence();
+  }
+  paintWatch();
+  if(tell)showToast('PNR watch stopped. This tab cleared the number.');
+}
+function watchText(){
+  if(!watch)return '';
+  const s=watch,mins=Math.max(0,Math.ceil((s.next-Date.now())/MIN));
+  return (s.warning||('Checked '+clock(s.at)+' IST'))+' · '+(s.abort?'Checking…':'Next '+(mins? 'in '+mins+' min':'when visible'))+' · Ends '+clock(s.end);
+}
+function paintWatch(){
+  const wrap=$('#seatRunning');wrap.hidden=!watch;
+  if(watch){
+    const txt=watchText();
+    if($('#seatRead').textContent!==txt)$('#seatRead').textContent=txt;
+  }
+  if($('#seatAction'))$('#seatAction').textContent=watch?(ticketSession?.number===watch.code?'Stop PNR watch':'Replace current PNR watch'):'Watch seat changes';
+  if($('#watchInAlerts'))$('#watchInAlerts').hidden=!watch;
+}
+function ticketTrip(s){
+  const t=s?.ticket;
+  if(!t||s.demo||t.cancelled||!t.id||!t.board||!t.startDate||t.startDate<istDate(Date.now()-5*DAY)||t.startDate>istDate(Date.now()+DAY))return null;
+  return {id:t.id,board:t.board,date:t.startDate};
+}
+function watchPanel(s){
+  if(s.demo||s.ticket.cancelled)return '';
+  let ok=false;
+  try{ok=SeatChanges.snapshot(s.ticket).some(p=>['WL','RAC'].includes(p.state))}catch{}
+  if(!ok)return '';
+  return '<div class="seatOpt"><strong>'+icon('bell')+'Seat change alerts</strong>'+
+    '<p>WL → RAC, WL → confirmed and RAC → confirmed.</p>'+
+    '<p>This tab keeps your PNR in memory and checks Loko every 5 minutes while visible, for up to 6 hours. Stop or close the tab to clear it.</p>'+
+    (ticketTrip(s)?'<label class="reviewSeat"><input type="checkbox" id="reviewSeat"> Also review this train for station alerts</label>':'')+
+    '<button type="button" class="btn primary" id="seatAction"></button>'+
+    '<button class="link" type="button" data-act="phoneHelp">'+icon('bell')+'With screen off on Android</button></div>';
+}
+function startSeat(s){
+  if(!s||s.demo||s!==ticketSession||!s.number||!s.ticket||s.ticket.cancelled)return;
+  if(watch?.code===s.number){endSeat();close();return}
+  const people=SeatChanges.snapshot(s.ticket);
+  if(!people.some(p=>p.state==='WL'||p.state==='RAC'))return;
+  if(watch)endSeat(false);
+  RailPlayer.arm();persist();
+  const now=Date.now();
+  watch={code:s.number,people,id:s.ticket.id,day:s.ticket.boardDate,at:s.checked||now,next:(s.checked||now)+INTERVAL,
+    end:now+360*MIN,warning:'',abort:null,fail:0};
+  paintWatch();
+  if($('#reviewSeat')?.checked&&ticketTrip(s)){ticketToTrip(s);return}
+  close();showToast('PNR watch on. Keep this tab visible.','alerts','Alert settings');
+}
+async function refreshSeat(){
+  const s=watch;
+  if(!s||s.abort||Date.now()<s.next||document.hidden)return;
+  s.abort=new AbortController();const abort=s.abort;
+  const limit=setTimeout(()=>abort.abort(),18000);
+  paintWatch();
+  try{
+    const res=await fetch(provider+'pnr-details',{method:'POST',mode:'cors',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',
+      signal:abort.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({pnr:s.code})});
+    if(watch!==s)return;
+    if(!res.ok)throw Error('OFFLINE');
+    const raw=await res.json();
+    if(s!==watch||Date.now()>=s.end)return;
+    const t=RailTicket.normalize(raw,s.code);
+    if(s.id&&t.id&&s.id!==t.id||s.day&&t.boardDate&&s.day!==t.boardDate)throw Error('MISMATCH');
+    if(t.cancelled){endSeat(false);showToast('Watch ended. Verify the cancellation with Indian Railways.');return}
+    const {people,changes}=SeatChanges.compare(s.people,SeatChanges.snapshot(t));
+    s.people=people;s.warning='';s.at=Date.now();s.fail=0;
+    if(ticketSession?.number===s.code&&ticketSession?.ticket&&$('#ticketPanel')){
+      ticketSession.ticket=t;ticketSession.checked=s.at;
+      if(!$('#pnrUpdates')?.open)ticketResult(ticketSession);
+    }
+    const finished=people.every(p=>p.state==='CNF'||p.state==='CANCEL');
+    if(finished)endSeat(false,true);
+    if(changes.length)seatBell(changes);
+    else if(finished)showToast('No remaining waiting list or RAC passengers. Watch ended.');
+  }catch(e){
+    if(watch!==s)return;
+    if(['MISMATCH','PASSENGERS'].includes(e.message)){
+      endSeat(false);showToast('Watch stopped. The passenger list changed. Check your ticket again.');return;
+    }
+    s.warning='Update unavailable';s.fail++;
+  }finally{
+    clearTimeout(limit);
+    if(s===watch){s.abort=null;s.next=Date.now()+INTERVAL*Math.min(3,Math.max(1,s.fail));paintWatch()}
+  }
+}
+function monitorBells(){
+  RailPlayer.expire();
+  const counter=$('#bellLeft');if(counter)counter.textContent=RailPlayer.remaining()+' s';
+  if(!watch)return;
+  if(Date.now()>=watch.end){endSeat(false,true);showToast('Six-hour PNR watch finished.');return}
+  paintWatch();refreshSeat();
+}
+function testSeats(){
+  showDialog('Try a seat alert','<p>Sample reservations only. Each test runs for '+prefs.seconds+' seconds unless you end it early.</p>'+
+    '<div class="menuList">'+['WL-RAC','WL-CNF','RAC-CNF'].map(pair=>button('sampleUpgrade',pair.replace('-',' → '),'ticket','','data-pair="'+pair+'"')).join('')+'</div>'+button('alerts','Back to alerts',null,'btn full'));
+}
+function phoneHelp(){
+  const u=new URLSearchParams({seconds:String(prefs.seconds),lang:prefs.voice==='hi-IN'?'hi':'en',lead:String(prefs.minutes)});
+  const trip=ticketSession?ticketTrip(ticketSession):active;
+  if(trip&&!trip.demo&&/^\d{5}$/.test(trip.id)&&/^[A-Z][A-Z0-9]{0,5}$/.test(trip.board)&&/^\d{4}-\d{2}-\d{2}$/.test(trip.date)){
+    u.set('train',trip.id);u.set('station',trip.board);u.set('date',trip.date);
+  }
+  const link='intent://watch?'+u.toString()+'#Intent;scheme=railwatch;package=app.railwatch.voice;end';
+  showDialog('Screen-off alerts','<div class="pnrIntro"><span>'+icon('bell')+'</span><div><b>RailWatch Voice for Android</b><small>Android 8 and later · optional app</small></div></div>'+
+    '<p>Closing a web page stops its voice alerts. For spoken reminders on a locked phone, start a watch in the Android app. You can close this page afterwards.</p>'+
+    '<ol class="phoneSteps"><li>Install the companion and allow notifications.</li><li>Enter your own PNR in the app. For train reminders, check the train, station and start date.</li><li>Choose 60, 90 or 120 seconds, test your alarm volume, then tap <b>Start watch</b>. Keep its ongoing notification active.</li></ol>'+
+    '<a class="btn primary full" href="'+esc(link)+'">Open installed app '+icon('external')+'</a>'+
+    '<button type="button" class="btn full" id="getApk">Download Android app (.apk)</button>'+
+    '<p class="fine">The app checks one booking and one train for up to 5 hours 45 minutes per session. Your PNR is never in the link. Stop the watch from the phone notification. Android battery restrictions or network delays may postpone alerts. Restart the watch if you still need it.</p>'+
+    '<p class="fine">Browser and Android watches are separate. Use one at a time to avoid duplicate alerts. The app cannot change how other services sound.</p>'+button('alerts','Back to alerts',null,'link'));
+  $('#getApk').onclick=()=>{
+    const data=atob(document.getElementById('appPackage').textContent.trim());
+    const href=URL.createObjectURL(new Blob([Uint8Array.from(data,ch=>ch.charCodeAt(0))],{type:'application/vnd.android.package-archive'}));
+    const a=document.createElement('a');a.href=href;a.download='RailWatch-Voice.apk';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000);
+  };
+}
+window.addEventListener('pagehide',()=>{endSeat(false);silence()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)monitorBells()});
+
+
 function silence(){
-  RailPlayer.silence();if($('#ring').open)$('#ring').close();
+  RailPlayer.silence();if($('#ring').open)closeBell();
   $('#toast').hidden=true;
 }
-function announce(t,event,test=false){
+function announce(t,event,test=false,fromSaved=false){
   const voice=prefs.voice||'en-IN';
   const message=RailAlerts.message(t,event,voice,test);
   if(!test){
@@ -2000,30 +2638,31 @@ function announce(t,event,test=false){
   }
   if(t.demo&&!test)return;
   silence();
-  const warning=RailPlayer.play(prefs,message.speech,test);
+  ringTrip=fromSaved?t:null;
+  const meter=runBell('train',message.speech,test);
   const ring=$('#ring');
   $('#ringContent').innerHTML='<div class="ringSymbol">'+icon('bell')+'</div><div class="ringTag">'+
-    (test?'TEST ALERT':event.kind==='arrived'?'AT YOUR STATION':'TRAIN REMINDER')+'</div><h2 id="ringTitle">'+esc(t.boardName||t.board)+'</h2>'+
+    (test?'TEST ALERT':fromSaved?'SAVED TRAIN · LAST ESTIMATE':event.kind==='arrived'?'AT YOUR STATION':'TRAIN REMINDER')+'</div><h2 id="ringTitle">'+esc(t.boardName||t.board)+'</h2>'+
     '<p lang="'+voice+'">'+esc(message.body)+'</p>'+
     (!test&&t.eta?'<div class="ringEta">Last estimate · '+clock(t.eta)+' IST</div>':'')+
-    (warning?'<div class="message">'+esc(warning)+'</div>':'')+
+    meter+
     '<div class="ringButtons">'+button('silence',test?'End test':'Silence','bell','btn primary')+(!test?button('stop','Stop updates','stop','btn danger'):'')+'</div>'+
-    (!test&&event.kind!=='arrived'?button('recheck','Check latest status','refresh','link recheck'):'')+
+    (!test&&event.kind!=='arrived'?button('recheck',fromSaved?'Check train '+esc(t.id):'Check latest status','refresh','link recheck'):'')+
     '<small>'+(test?'This preview uses sample data.':'Silence keeps your next reminder on.')+'</small>';
   ring.showModal();
 }
 function toggleSetting(id,on,name,disabled=false){
   return '<div class="toggleLabel">'+name+toggle(id,!!on,name).replace('<button','<button '+(disabled?'disabled':''))+'</div>';
 }
-function calendarEditor(){
-  const t=active&&!active.demo?active:null;
+function calendarEditor(plan=null){
+  const t=plan||(active&&!active.demo?active:null);
   const estimate=t&&!stopped&&RailAlerts.eligible(t)&&t.eta>Date.now()&&t.checked>Date.now()-15*MIN&&
     (!t.reportedAt||t.reportedAt>Date.now()-15*MIN)&&!t.stale&&!warning?t.eta:null;
-  const day=RailCalendar.asIST(estimate||Date.now()).slice(0,10);
-  const time=estimate?RailCalendar.asIST(estimate).slice(11):'';
+  const day=plan?.boardDate||RailCalendar.asIST(estimate||Date.now()).slice(0,10);
+  const time=plan?.boardTime||(estimate?RailCalendar.asIST(estimate).slice(11):'');
   const validLeads=RailAlerts.leads.filter(m=>!estimate||estimate-m*MIN>Date.now());
   const lead=validLeads.includes(prefs.minutes)?prefs.minutes:Math.max(0,...validLeads.filter(n=>n<prefs.minutes));
-  const intro=estimate?'The form shows your latest estimate. Check it before saving.':'Enter the boarding time from your ticket or the latest station report.';
+  const intro=plan?'Confirm the boarding date and time on your ticket. Only the journey details go in this reminder.':estimate?'The form shows your latest estimate. Check it before saving.':'Enter the boarding time from your ticket or the latest station report.';
   showDialog('Calendar reminder',
     '<div class="calendarIntro">'+icon('calendar')+'<div><b>For when the page is closed</b><p>'+intro+'</p></div></div>'+
     '<form id="calendarForm" class="calendarForm">'+
@@ -2056,13 +2695,347 @@ function calendarEditor(){
   };
 }
 
+// The third party owns its subscriptions. Opening a link never marks a trip as enrolled.
+/* Private PNR requests intentionally bypass the train lookup cache, logs,
+   autocomplete, service workers and auto-refresh. */
+const officialTicket='https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html?locale=en';
+const ticketFooter=()=>'<div class="ticketFoot">'+outside(officialTicket,'Check on Indian Railways '+icon('external'))+outside('https://loko.devh.in/privacy','Loko privacy')+'</div>';
+let ticketSession=null;
+function clearTicket(){
+  const s=ticketSession;
+  ticketSession=null;
+  if(!s)return;
+  clearTimeout(s.expire);s.request?.abort();s.request=null;
+  s.number='';s.ticket=null;
+  const panel=$('#ticketPanel');
+  if(panel){panel.querySelectorAll('input').forEach(el=>{el.value='';el.checked=false});panel.replaceChildren();panel.remove()}
+}
+function limitTicket(s){
+  clearTimeout(s.expire);
+  s.deadline=Date.now()+5*MIN;
+  s.expire=setTimeout(()=>{
+    if(ticketSession===s){close();showToast('Ticket cleared for privacy. You can check again.')}
+  },5*MIN);
+}
+function ticketView(s,title,html){
+  if(s!==ticketSession)return;
+  $('#dialogTitle').textContent=title;
+  const panel=$('#ticketPanel');
+  panel.innerHTML=html;
+  dialog.scrollTop=0;panel.focus({preventScroll:true});
+}
+function openTicket(){
+  showDialog('Check PNR','<div id="ticketPanel" tabindex="-1"></div>');
+  const s=ticketSession={number:'',ticket:null,request:null,expire:0,deadline:0,demo:false};
+  limitTicket(s);
+  ticketView(s,'Check PNR',
+    '<div class="pnrIntro"><span>'+icon('ticket')+'</span><div><b>Reserved ticket</b><small>View your class, seat and current booking status.</small></div></div>'+
+    '<form id="pnrForm" autocomplete="off" novalidate><label class="ticketLabel" for="ticketNumber">10-digit PNR</label>'+
+    '<input id="ticketNumber" type="text" inputmode="numeric" class="control pnrNum" placeholder="Enter your PNR" autocomplete="off" autocorrect="off" spellcheck="false" aria-describedby="ticketInfo" required>'+
+    '<p id="ticketInfo" class="smallTicket">Use your own ticket. Ticket details clear on closing or after 5 minutes. If you start a watch, this tab retains the PNR in memory until the watch ends.</p>'+
+    '<label class="pnrConsent"><input type="checkbox" id="pnrConsent" required><span>I agree to share my PNR with <b>Loko</b>, a third-party service that also tracks it in the background. Messages are optional.</span></label>'+
+    '<div id="pnrError" role="alert"></div><button id="checkTicket" class="btn primary" type="submit">'+icon('search')+'Check PNR</button></form>'+
+    '<button type="button" class="link sampleTicket" id="sampleTicket">Preview a sample ticket '+icon('path')+'</button>'+ticketFooter());
+  const input=$('#ticketNumber'),consent=$('#pnrConsent'),err=$('#pnrError'),submit=$('#checkTicket');
+  input.oninput=()=>{err.textContent='';input.removeAttribute('aria-invalid')};
+  consent.onchange=()=>{err.textContent=''};
+  $('#pnrForm').onsubmit=async e=>{
+    e.preventDefault();
+    if(s.request||s!==ticketSession)return;
+    const number=RailTicket.pnr(input.value);
+    if(!number){err.textContent='Enter exactly 10 digits. You can include spaces or a dash.';input.setAttribute('aria-invalid','true');input.focus();return}
+    if(!consent.checked){err.textContent='Review the Loko notice and tick the box to continue, or use Indian Railways below.';consent.focus();return}
+    if(location.protocol!=='https:'&&!['localhost','127.0.0.1'].includes(location.hostname)){
+      err.textContent='Open the published HTTPS website to check a real ticket. You can preview the sample here.';return
+    }
+    s.number=number;input.value='';err.textContent='';submit.disabled=input.disabled=consent.disabled=$('#sampleTicket').disabled=true;
+    submit.innerHTML=icon('refresh','spin')+'Checking ticket…';
+    try{
+      const reply=await privatePost(s,'pnr-details',{pnr:number});
+      if(s!==ticketSession)return;
+      s.ticket=RailTicket.normalize(reply,number);s.checked=Date.now();
+      limitTicket(s);ticketResult(s);
+    }catch(e){
+      if(s!==ticketSession)return;
+      s.number='';s.ticket=null;
+      err.textContent=ticketError(e);
+      submit.disabled=input.disabled=consent.disabled=$('#sampleTicket').disabled=false;
+      submit.innerHTML=icon('search')+'Check PNR';input.focus();
+    }
+  };
+  $('#sampleTicket').onclick=()=>{
+    if(s.request)return;
+    input.value='';s.number='';s.demo=true;
+    s.ticket=RailTicket.normalize({trainNumber:'12002',trainName:'Bhopal Shatabdi Express',fromStation:'NDLS',boardingPoint:'VGLJ',reservationUpto:'BPL',trainStartDate:istDate(),dateOfJourney:istDate(),journeyClass:'CC',chartStatus:'Chart prepared',
+      passengerList:[{bookingStatusDetails:'WL 4',currentStatus:'CNF',currentCoachId:'C2',currentBerthNo:31,currentBerthCode:'WS'},{bookingStatus:'CNF',currentStatus:'CNF',currentCoachId:'C2',currentBerthNo:32,currentBerthCode:'AS'}]},'');
+    ticketResult(s);
+  };
+}
+async function privatePost(s,path,body){
+  if(!['pnr-details','pnr/add-email','pnr/add-telegram'].includes(path)||s.request||s!==ticketSession||s.demo||Date.now()>=s.deadline)throw Error('CLOSED');
+  const controller=new AbortController();s.request=controller;
+  const deadline=setTimeout(()=>controller.abort(),18000);
+  try{
+    const res=await fetch(provider+path,{method:'POST',mode:'cors',headers:{'Accept':'application/json','Content-Type':'application/json'},
+      body:JSON.stringify(body),credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',signal:controller.signal});
+    if(res.status===429)throw Error('LIMIT');
+    if(!res.ok)throw Error(res.status>=500?'NETWORK':'NOT_FOUND');
+    const data=await res.json().catch(()=>{throw Error('NETWORK')});
+    if(s!==ticketSession||Date.now()>=s.deadline)throw Error('CLOSED');
+    if(RailTicket.rejected(data))throw Error('NOT_FOUND');
+    return data;
+  }finally{clearTimeout(deadline);if(s.request===controller)s.request=null}
+}
+function ticketError(e){
+  if(e.message==='LIMIT')return 'Loko is busy. Wait a minute before checking again.';
+  if(e.message==='MISMATCH')return 'The reply was for a different ticket. Check directly with Indian Railways.';
+  if(['NOT_FOUND','NO_DATA'].includes(e.message))return 'No usable ticket details were returned. Check the number or try Indian Railways below.';
+  if(e.message==='CLOSED')return 'This check expired. Please close it and try again.';
+  return 'The ticket service is unavailable. Try again later or check directly with Indian Railways.';
+}
+const stationLabel=code=>code?(stationName(code)===code?code:stationName(code)+' ('+code+')'):'Not reported';
+const ticketDate=day=>day?prettyDate(Rail.epoch(day))+' '+day.slice(0,4):'Not reported';
+const infoPair=(label,value)=>'<div><dt>'+label+'</dt><dd>'+esc(value||'Not reported')+'</dd></div>';
+function ticketResult(s){
+  if(ticketSession!==s)return;
+  const t=s.ticket;
+  const traveller=p=>{
+    const status=p.current||'Not reported';
+    const colour=/^(CNF|CONFIRM)/.test(status)?'confirmed':/^(CAN|WEBCAN|MOD)/.test(status)?'cancelled':'pending';
+    return '<span class="pnrBadge '+colour+'">'+esc(status)+'</span>';
+  };
+  const notice=t.cancelled?'This reservation appears cancelled or modified. Verify it with Indian Railways.':
+    'Confirm your final coach and berth with Indian Railways. Details can change until chart preparation.';
+  const route=t.id&&!s.demo&&!t.cancelled;
+  const upcoming=t.startDate&&t.startDate>istDate(Date.now()+DAY);
+  const past=t.startDate&&t.startDate<istDate(Date.now()-5*DAY);
+  const brief=s.demo?'Sample ticket · Simulated':'PNR ••••••'+esc(s.number.slice(-4))+' · '+clock(Date.now())+' IST';
+  const liveTrip=route&&!upcoming&&!past;
+  const seatRows=t.people.map((p,i)=>'<li><div><b>Passenger '+(i+1)+'</b>'+traveller(p)+'</div>'+
+    (p.details?'<strong>'+esc(p.details)+'</strong>':'')+
+    '<small>Booked · '+esc(p.booking||'Not reported')+(p.cl&&p.cl!==t.cl?' · '+esc(p.cl):'')+'</small></li>').join('');
+  ticketView(s,s.demo?'Sample reservation':'Reservation status',
+    '<div class="ticketStub"><div class="stubHead">'+icon('ticket')+brief+'</div>'+
+    '<div class="stubTrain">'+(t.id?'<span class="no">'+esc(t.id)+'</span>':'')+'<b>'+esc(t.name||(t.id?baseTrain(t.id).name:'Reserved journey'))+'</b></div>'+
+    '<dl class="ticketFacts">'+infoPair('Boarding point',stationLabel(t.board))+infoPair('Reserved up to',stationLabel(t.dest))+
+    infoPair('Boarding date',ticketDate(t.boardDate)+(t.boardTime?' · '+t.boardTime:''))+infoPair('Reservation class',t.cl)+
+    infoPair('Chart',t.chart)+infoPair('Train starts',ticketDate(t.startDate))+'</dl></div>'+
+    (seatRows?'<div class="ticketSection"><h3>Passengers</h3><small>Current status</small></div><ol class="passengerRows">'+seatRows+'</ol>':'<p class="smallTicket">Individual passenger details are unavailable.</p>')+
+    '<p class="smallTicket">'+esc(notice)+'</p>'+watchPanel(s)+
+    (s.demo?'<p class="ticketWarning">This example stays on your device. Check your own PNR to track the train or request updates.</p>':
+    '<details id="pnrUpdates"><summary>'+icon('bell')+'PNR status updates</summary><p>Choose how Loko should contact you about your reservation. Use your own email or Telegram account.</p>'+
+    '<form autocomplete="off" id="ticketMail"><label class="ticketLabel" for="ticketAddress">Your email address</label>'+
+    '<input type="email" inputmode="email" maxlength="254" class="control" id="ticketAddress" autocomplete="off" placeholder="you@example.com" required>'+
+    '<button class="btn secondary" type="submit">Send verification email</button></form>'+
+    '<button class="btn" id="ticketTelegram" type="button">Get Telegram link</button>'+
+    '<div id="ticketUpdateResult" role="status"></div>'+
+    '<p class="smallTicket">Finish verification with Loko. Stop these messages separately with Loko. Email and Telegram use their own notification sounds. For station alerts, track your train and open Automatic updates.</p></details>')+
+    (liveTrip?'<button id="ticketTrack" class="btn primary">'+icon('radar')+'Review trip & track</button>'+
+       '<p class="smallTicket">Only the route, train and start date go to the tracker. A PNR watch runs separately.</p>':'')+
+    (route&&(upcoming||past)?'<p class="ticketWarning">'+(upcoming?'Live tracking opens the day before the train starts. You can set up booking updates now.':'This run is outside the live tracking window.')+'</p>':'')+
+    (route&&!past?'<button id="ticketCalendar" class="ticketLink">'+icon('calendar')+'Set a calendar reminder</button>':'')+
+    '<div class="ticketBtns"><button type="button" class="link" id="ticketAgain">'+(s.demo?'Check my PNR':'Another PNR')+'</button><button class="btn" data-act="close">'+(s.demo?'Close':'Clear & close')+'</button></div>'+ticketFooter());
+  if($('#seatAction')){$('#seatAction').onclick=()=>startSeat(s);paintWatch()}
+  $('#ticketAgain').onclick=openTicket;
+  if(s.demo)return;
+  if(liveTrip)$('#ticketTrack').onclick=()=>ticketToTrip(s);
+  if($('#ticketCalendar'))$('#ticketCalendar').onclick=()=>{
+    const plan={id:t.id,board:t.board||t.from,boardName:stationName(t.board||t.from)||'',boardDate:t.boardDate,boardTime:t.boardTime};
+    if(!plan.board)plan.boardName='';
+    calendarEditor(plan);
+  };
+  $('#ticketMail').onsubmit=e=>{e.preventDefault();subscribeTicket(s,'email')};
+  $('#ticketTelegram').onclick=()=>subscribeTicket(s,'telegram');
+}
+async function subscribeTicket(s,channel){
+  if(s!==ticketSession||s.demo||!s.ticket||s.request||!s.number)return;
+  const mail=channel==='email',input=$('#ticketAddress'),box=$('#ticketUpdateResult');
+  if(mail&&!input.reportValidity())return;
+  const controls=[...$('#pnrUpdates').querySelectorAll('button,input')];
+  controls.push(...$('#ticketPanel').querySelectorAll('#ticketTrack,#ticketCalendar'));
+  controls.forEach(b=>b.disabled=true);
+  box.textContent=mail?'Requesting verification…':'Preparing a Telegram link…';
+  try{
+    const data=await privatePost(s,mail?'pnr/add-email':'pnr/add-telegram',mail?{pnr:s.number,emails:[input.value.trim()]}:{pnr:s.number});
+    if(s!==ticketSession)return;
+    if(mail){
+      input.value='';
+      box.textContent='Check your inbox for a verification message from Loko. Email updates require confirmation.';
+    }else{
+      const url=RailTicket.botLink(data,s.number);
+      if(!url)throw Error('NO_LINK');
+      box.innerHTML=outside(url,'Continue in Telegram '+icon('external'))+'<br>Confirm the bot request in Telegram to enable updates.';
+    }
+  }catch(e){
+    if(s!==ticketSession)return;
+    box.textContent=e.message==='LIMIT'?'Too many requests. Please wait a minute.':'Could not verify setup. Check directly on Loko before trying again. ';
+    if(e.message!=='LIMIT')box.insertAdjacentHTML('beforeend',outside('https://loko.devh.in/','Open Loko'));
+  }finally{if(s===ticketSession)controls.forEach(b=>b.disabled=false)}
+}
+async function ticketToTrip(s){
+  if(s!==ticketSession||s.demo||!s.ticket||s.request)return;
+  const t=s.ticket,train=baseTrain(t.id);
+  // Boarding and the start of the train can fall on different days.
+  let date=t.startDate,derived=false;
+  if(!date&&t.boardDate&&t.board){
+    if(t.board===(t.origin||train.from))date=t.boardDate;
+    else{
+      const abort=new AbortController();s.request=abort;
+      const btn=$('#ticketTrack');btn.disabled=true;
+      btn.innerHTML=icon('refresh','spin')+'Checking train start date…';
+      try{
+        const raw=await api('train/schedule',{train:t.id},abort.signal,6500);
+        const stops=Rail.scheduleData(raw,t.boardDate);
+        const at=stops.filter(v=>v.id===t.board&&!v.skip);
+        const first=stops[0]?.dep??stops[0]?.arr;
+        const departure=at[0]?.dep??at[0]?.arr;
+        if(at.length===1&&Number.isFinite(first)&&Number.isFinite(departure)&&departure>=first&&
+           (!t.origin||stops[0].id===t.origin)&&(!t.dest||stops.slice(stops.indexOf(at[0])+1).some(v=>v.id===t.dest))){
+          const offset=Rail.epoch(istDate(departure))-Rail.epoch(istDate(first));
+          if(offset>=0&&offset<=5*DAY){date=istDate(Rail.epoch(t.boardDate)-offset);derived=true}
+        }
+      }catch{/* Leave an unknown start date blank for the traveller to confirm. */}
+      finally{if(s.request===abort)s.request=null}
+    }
+  }
+  if(s!==ticketSession||!dialog.open)return;
+  // Never spread a provider response, reservation or passenger object into the tracker.
+  const board=t.board||t.from;
+  const trip={id:train.id,name:train.name,from:train.from,to:train.to,board,boardName:board?stationName(board):'',dest:t.dest,destName:t.dest?stationName(t.dest):'',date};
+  const note=(t.boardDate?'Boarding on '+ticketDate(t.boardDate)+'. ':'')+(!t.board?'Confirm the boarding point on the ticket. ':'')+
+    (derived?'The train start date is estimated from its timetable. Please confirm it.':date?'Confirm the train start date and stops.':'Enter the date the train left its first station. It may be earlier than your boarding date.');
+  entry(trip,false,{date,note});
+}
+dialog.addEventListener('close',()=>{if(!dialog.open)clearTicket()});
+window.addEventListener('pagehide',()=>{if(ticketSession)close()});
+document.addEventListener('visibilitychange',()=>{if(ticketSession&&Date.now()>=ticketSession.deadline)close()});
+
+
+function autoEntry(){
+  return '<button type="button" data-act="updates" class="autoEntry"><span class="signal">'+icon('bell')+'</span><span><b>Automatic updates</b><small>Get alerts with RailWatch closed</small></span>'+icon('path')+'</button>';
+}
+function outside(url,text,cls=''){
+  return '<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">'+text+'</a>';
+}
+function manageExternal(open=false){
+  return '<details class="externalStop" '+(open?'open':'')+'><summary>How to stop external alerts</summary>'+
+    '<p>RailWatch stops its own reminders only. To disable phone alerts, manage notifications for <b>trainlivestatus.com</b> in your browser’s site settings. This affects all alerts from that site. Individual trip alerts expire after the journey.</p>'+
+    '<p>For WhatsApp, send <b>STOP</b> in your TrainLiveStatus chat. The draft opens in WhatsApp and you choose whether to send it.</p>'+
+    outside(RailUpdates.stopWhatsApp,'Open STOP message '+icon('path'),'providerStop')+
+    '<p>Stop an Android watch from its ongoing notification. Manage external PNR messages with Loko or its Telegram bot. Closing RailWatch will not cancel those updates.</p><p>Delete imported calendar events in your calendar app.</p></details>';
+}
+function updates(preferred,manage=false){
+  const trips=RailUpdates.choices(active,saved);
+  const index=Math.max(0,trips.findIndex(t=>RailUpdates.same(t,preferred)));
+  const intro='<p class="autoLead">TrainLiveStatus can send alerts after you close RailWatch. Set up each journey separately.</p>';
+  const empty='<div class="autoEmpty">'+icon('train')+'<b>Choose your own train</b><p>Add a train and boarding station to set up alerts. Sample trips stay separate.</p>'+
+    button('add','Add a train','plus','btn primary')+'</div>';
+  const picker='<label class="autoLabel" for="autoTrip">Train and boarding station</label>'+
+     '<select class="control" id="autoTrip">'+trips.map((t,i)=>'<option value="'+i+'" '+(i===index?'selected':'')+'>'+esc(t.id+' · '+(t.boardName||t.board)+(t.boardName&&t.boardName!==t.board?' ('+t.board+')':'')+(t.dest?' → '+t.dest:''))+'</option>').join('')+'</select>'+
+     '<div id="autoName"></div><div class="channel" role="group" aria-label="Delivery method">'+
+     button('phoneInfo','Phone alert','bell','method','aria-pressed="true"')+
+     button('chatInfo','WhatsApp','chat','method','aria-pressed="false"')+'</div><div id="channelDetails"></div>';
+  const local='<div class="localPrefs"><h3>In RailWatch</h3>'+
+    button('phoneHelp','Android screen-off voice alerts','bell','btn full')+
+    toggleSetting('returnRefresh',prefs.returnRefresh,'Refresh on return')+
+    '<p class="fine">After 5 minutes away, recheck your active train and the next 6 hours at its boarding station. Other saved trains at that stop get matching estimates. No checks run while you’re away.</p>'+
+    toggleSetting('savedTimers',prefs.savedTimers,'Saved train reminders')+
+    '<p class="fine">Open each saved train to get its estimate. With this page active, reminders use those times, even after you switch trains. Tap Refresh to check for delays.</p>'+
+    (stopped?'<p class="pauseNote">RailWatch reminders are paused. Resume updates on the tracker to restart them.</p>':'')+'</div>';
+  showDialog('Automatic updates','<div class="autoPanel">'+(manage?manageExternal(true):'')+intro+(trips.length?picker:empty)+
+    (!manage?manageExternal():'')+local+
+    '<div class="autoFoot">'+button('alerts','All alerts',null,'link')+button('close','Done',null,'btn primary')+'</div></div>');
+  if(!trips.length)return;
+  const sel=$('#autoTrip'),phone=content.querySelector('[data-act="phoneInfo"]'),chat=content.querySelector('[data-act="chatInfo"]');
+  function channel(kind){
+    const t=trips[Number(sel.value)];
+    if(!t)return;
+    const phoneMode=kind==='phone',num=esc(t.id),station=esc(t.boardName&&t.boardName!==t.board?t.boardName+' ('+t.board+')':t.board);
+    const date=t.date&&Number.isFinite(Rail.epoch(t.date))?prettyDate(Rail.epoch(t.date)):'';
+    $('#autoName').textContent=t.name||'Train '+t.id;
+    phone.setAttribute('aria-pressed',String(phoneMode));
+    chat.setAttribute('aria-pressed',String(!phoneMode));
+    const wa=RailUpdates.whatsapp(t);
+    const privacy=outside('https://trainlivestatus.com/privacy-policy','Privacy policy');
+    $('#channelDetails').innerHTML=phoneMode?
+      '<div class="methodInfo"><b>Arrival and platform alerts</b><ol><li>Open train '+num+' and check its start date'+(date?' ('+esc(date)+')':'')+'.</li>'+
+      '<li>Tap <b>Alert me before my station</b>. Choose <b>'+station+'</b> and a lead time of 15, 30, 60 or 90 minutes.</li>'+
+      '<li>Tap <b>Turn on alert</b> and allow notifications. Wait for confirmation.</li></ol>'+
+      outside(RailUpdates.openTrain(t),'Open train '+num+' '+icon('external'),'btn primary externalGo')+
+      '<p class="fine">This opens TrainLiveStatus and shares the train number. If the trip ended, select an upcoming date. '+privacy+'</p></div>':
+      '<div class="methodInfo"><b>Station updates and delays</b><ol><li>'+(wa?'Check and send the prepared train message.':'Enter '+num+' on TrainLiveStatus if supported, then open WhatsApp.')+'</li>'+
+      '<li>Confirm the run and choose <b>'+station+'</b> in the chat.</li>'+
+      '<li>Send <b>STOP</b> to end updates. After 24 hours you may need to reply to continue.</li></ol>'+
+      outside(wa||'https://trainlivestatus.com/whatsapp-alerts',(wa?'Open WhatsApp draft':'Open TrainLiveStatus')+' '+icon('external'),'btn externalGo chatGo')+
+      '<p class="fine">Sending a message shares your WhatsApp number with '+outside('https://trainlivestatus.com/whatsapp-alerts','TrainLiveStatus')+'. No PNR is needed. '+privacy+'</p></div>';
+  }
+  sel.onchange=()=>channel(chat.getAttribute('aria-pressed')==='true'?'chat':'phone');
+  phone.onclick=()=>channel('phone');
+  chat.onclick=()=>channel('chat');
+  channel('phone');
+}
+function rememberEstimate(t){
+  savedTimes=RailUpdates.record(savedTimes,saved,t);
+  if(t&&RailUpdates.sameRun(t,active)&&(sent.due||sent.soon))markEstimate(t);
+}
+function markEstimate(t){
+  const snapshot=savedTimes.find(s=>RailUpdates.sameRun(s,t));
+  if(snapshot)snapshot.sent=true;
+}
+function timerLabel(t){
+  const time=savedTimes.find(v=>RailUpdates.same(v,t));
+  if(!time||sample||stopped||(!prefs.savedTimers&&!prefs.returnRefresh)||time.eta<=Date.now()||time.checked<=Date.now()-DAY)return '';
+  return '<span data-countdown="'+time.eta+'" class="savedCountdown" title="Last estimate at '+clock(time.checked)+' IST">Est. '+esc(duration(time.eta-Date.now()))+' left</span>';
+}
+function updateTimerLabels(now){
+  document.querySelectorAll('[data-countdown]').forEach(el=>{
+    const ms=Number(el.dataset.countdown)-now;
+    const label=ms>0?'Est. '+duration(ms)+' left':'Check live status';
+    if(el.textContent!==label)el.textContent=label;
+  });
+}
+function savedAlarm(now){
+  if(!prefs.savedTimers||stopped||sample||busy||document.hidden||$('#ring').open||!active)return;
+  const t=RailUpdates.nextReminder(savedTimes,active,prefs.minutes,now);
+  if(!t)return;
+  t.sent=true;persist();
+  const event={kind:prefs.minutes?'soon':'due',minutes:Math.max(0,Math.ceil((t.eta-now)/MIN))};
+  announce(t,event,false,true);
+}
+let pendingVisit=true,awaySince=0,returnJob=0;
+function onLeave(){
+  awaySince=Date.now();
+  if(returnJob&&job===returnJob&&busy){stopJob();returnJob=0;render()}
+}
+function onReturn(){
+  if(document.hidden||!document.hasFocus())return;
+  const now=Date.now(),reopened=pendingVisit||!!awaySince&&now-awaySince>=5*MIN;
+  pendingVisit=false;awaySince=0;
+  if(!reopened||dialog.open||$('#ring').open||!active)return;
+  let previous=0;
+  const gate=storage+'.visit.'+tripId(active);
+  try{previous=Number(sessionStorage.getItem(gate))||0}catch{}
+  if(!RailUpdates.revisit(active,{on:prefs.returnRefresh,paused:stopped,busy,visible:true,online:navigator.onLine,previous},now))return;
+  try{sessionStorage.setItem(gate,String(now))}catch{}
+  const task=track(active,{refresh:true,auto:true,returning:true});
+  const seq=returnJob=job;
+  task.finally(()=>{if(seq===returnJob)returnJob=0});
+}
+
+
 function alerts(keep=false,focus=''){
   const top=keep?dialog.scrollTop:0;
   $('#newAlert').hidden=true;
   const desktop=!singleFile&&'Notification'in window&&window.isSecureContext&&location.protocol==='https:';
   const allowed=desktop&&Notification.permission==='granted';
-  showDialog('Arrival alerts',
-    '<div class="tryRow"><span class="signal">'+icon('bell')+'</span><div><b>Try your alert</b><small>Check your media volume first.</small></div>'+button('testAlert','Test alert','play','btn primary')+'</div>'+
+  showDialog('Train & seat alerts',
+    '<button data-act="phoneHelp" type="button" class="autoEntry"><span class="signal">'+icon('bell')+'</span><span><b>Android voice alerts</b><small>With the website closed or screen off</small></span>'+icon('path')+'</button>'+
+    '<div class="alarmConfig"><label for="bellDuration"><b>Repeat sound and voice for</b></label><select id="bellDuration" class="control">'+
+    [60,90,120].map(v=>'<option value="'+v+'" '+(prefs.seconds===v?'selected':'')+'>'+({60:'1 minute',90:'1 minute 30 seconds',120:'2 minutes'})[v]+'</option>').join('')+'</select>'+
+    '<div class="testBells">'+button('testAlert','Test train','train','btn')+button('testSeats','Test seat','ticket','btn')+'</div><p class="fine">Applies to train and seat alerts in this tab. Tap Silence to end an alert early.</p></div>'+
+    '<button class="btn full danger" type="button" id="watchInAlerts" data-act="endSeat" '+(!watch?'hidden':'')+'>Stop PNR watch</button>'+
+    '<button data-act="pnr" type="button" class="calEntry">'+icon('ticket')+'<span><b>PNR updates</b><small>Watch for WL → RAC, WL → CNF and RAC → CNF.</small></span>'+icon('path')+'</button>'+
+    autoEntry()+
     '<button type="button" class="calEntry" data-act="calendar">'+icon('calendar')+'<span><b>Calendar reminder</b><small>Save a fixed alert for when this page is closed.</small></span>'+icon('path')+'</button>'+
     '<label for="lead"><b>Remind me</b></label>'+
     '<select id="lead" class="control">'+RailAlerts.leads.map(m=>'<option value="'+m+'" '+(prefs.minutes===m?'selected':'')+'>'+(m?m+' minutes before arrival':'At the estimated time')+'</option>').join('')+'</select>'+
@@ -2080,6 +3053,7 @@ function alerts(keep=false,focus=''){
     toggleSetting('auto',prefs.auto,'Auto-switch after a missed train')+
     (active?button('stop',stopped?'Resume updates':'Stop updates',stopped?'play':'stop','btn full '+(stopped?'primary':'danger')):'')+
     '<h3>Recent alerts</h3>'+(log.length?log.map(l=>'<div class="log"><span>'+esc(l.text)+'</span><time>'+prettyDate(l.at)+'<br>'+clock(l.at)+'</time></div>').join('')+button('clearLog','Clear history',null,'link'):'<p>No alerts yet.</p>'));
+  $('#bellDuration').onchange=e=>{prefs.seconds=SeatChanges.seconds(e.target.value);updatePreferences()};
   $('#lead').onchange=e=>{prefs.minutes=Number(e.target.value);updatePreferences()};
   $('#voice').onchange=e=>{prefs.voice=e.target.value;$('#voiceHelp').textContent=RailPlayer.voiceNote(prefs.voice);updatePreferences()};
   if(focus)content.querySelector(focus)?.focus({preventScroll:true});
@@ -2126,10 +3100,16 @@ document.addEventListener('click',ev=>{
   switch(a){
     case 'home':close();window.scrollTo({top:0,behavior:'smooth'});break;
     case 'saved':
-      showDialog('Saved trains',listHtml(currentList())+button('add','Add train','plus','btn primary full')+
+      showDialog('Saved trains',autoEntry()+listHtml(currentList())+button('add','Add train','plus','btn primary full')+
         (sample?'<p class="fine">These are sample trips. '+button('clearExamples','Show my trains',null,'link')+'</p>':'<p class="fine">Saved in this browser · '+saved.length+' of 10</p>'));break;
+    case 'pnr':openTicket();break;
     case 'help':help();break;
     case 'alerts':alerts();break;
+    case 'updates':updates(active);break;
+    case 'updatesFor':updates(which);break;
+    case 'manageExternal':updates(active,true);break;
+    case 'returnRefresh':case 'savedTimers':
+      alertOption(a,b);renderSide();break;
     case 'close':close();break;
     case 'cancelJob':stopJob();render();break;
     case 'check':if(active&&!busy&&!stopped)track({...active,date:active.demo?istDate():active.date},{refresh:true,auto:!active.demo&&['running','scheduled','arrived','board'].includes(active.state)});break;
@@ -2153,8 +3133,22 @@ document.addEventListener('click',ev=>{
     case 'auto':prefs.auto=!prefs.auto;renderSide();persist();if(dialog.open)alerts(true);else showToast('Auto-switch turned '+(prefs.auto?'on.':'off.'));break;
     case 'desktop':device();break;
     case 'calendar':calendarEditor();break;
-    case 'recheck':silence();if(active&&!busy&&!stopped&&!active.demo)track(active,{refresh:true,auto:true});break;
+    case 'recheck':{
+      const toCheck=ringTrip;silence();ringTrip=null;
+      if(!busy&&!stopped){
+        if(toCheck&&saved.some(s=>RailUpdates.same(s,toCheck)))track(toCheck);
+        else if(active&&!active.demo)track(active,{refresh:true,auto:true});
+      }
+      break;
+    }
     case 'sound':case 'vibrate':case 'distance':alertOption(a,b);break;
+    case 'phoneHelp':phoneHelp();break;
+    case 'testSeats':testSeats();break;
+    case 'sampleUpgrade':{
+      const [from,to]=b.dataset.pair.split('-');RailPlayer.arm();
+      if(SeatChanges.valid(from,to))seatBell([{index:1,from,to}],true);break
+    }
+    case 'endSeat':endSeat();if(dialog.open)close();break;
     case 'testAlert':
       RailPlayer.arm();
       announce({id:'12002',board:'VGLJ',boardName:'Jhansi Jn',pf:'1'},{kind:'distance',km:5},true);break;
@@ -2173,17 +3167,29 @@ window.addEventListener('storage',e=>{
   if(e.key!==storage||!e.newValue)return;
   try{
     const v=JSON.parse(e.newValue);
-    if(v.stopped&&!stopped){stopJob();stopped=v.stopped;dismissAlerts();if(active?.demo)active=demo(active.id);renderActive();renderSide()}
+    if(v.prefs){
+      prefs.returnRefresh=v.prefs.returnRefresh===true;
+      prefs.savedTimers=v.prefs.savedTimers===true;
+    }
+    if(Array.isArray(v.savedTimes))savedTimes=RailUpdates.compact(v.savedTimes,saved);
+    if(v.stopped&&!stopped){endSeat(false);stopJob();stopped=v.stopped;dismissAlerts();if(active?.demo)active=demo(active.id);renderActive();renderSide()}
     if(v.cur&&tripId(v.cur)===tripId(active)&&v.cur.id===active?.id&&!v.stopped)Object.assign(sent,v.sent||{});
   }catch{}
 });
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
-$('#ring').addEventListener('cancel',()=>RailPlayer.silence());
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)onLeave();
+  else {onReturn();tick()}
+});
+window.addEventListener('pageshow',onReturn);
+window.addEventListener('focus',onReturn);
+window.addEventListener('pagehide',onLeave);
+$('#ring').addEventListener('cancel',e=>{e.preventDefault();silence()});
 window.speechSynthesis?.addEventListener?.('voiceschanged',()=>{if($('#voiceHelp'))$('#voiceHelp').textContent=RailPlayer.voiceNote(prefs.voice)});
-render();tick();setInterval(tick,1000);setInterval(()=>map.tick(),15000);
+render();onReturn();tick();setInterval(tick,1000);setInterval(()=>map.tick(),15000);
 if(prefs.desk&&canUseWorker())localNotifier().catch(()=>{});
 })();
 
 </script>
+<script id="appPackage" type="application/octet-stream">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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+A8AAAAAAACMBwAAAAAAABqHCXGEBwAAgAcAAEIEAAAsAAAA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</script>
 </body>
 </html>
